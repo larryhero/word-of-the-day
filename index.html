@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word of the Day</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap">
+<style>
+  :root { --u: min(1vw, 2.84vh); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; overflow: hidden; background: #1b1b20; }
+  body {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 0 calc(var(--u) * 6); cursor: pointer; user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .top { display: flex; align-items: baseline; gap: calc(var(--u) * 3); color: #b4b4bc; }
+  #t { font: 700 calc(var(--u) * 2.5)/1.3 Inter, "Segoe UI", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+  #s { font: italic 400 calc(var(--u) * 3.3)/1.3 "Source Serif 4", Georgia, serif; }
+  h1 { font: 700 calc(var(--u) * 7.8)/1.2 "Source Serif 4", Georgia, serif; color: #f4f4f6; margin-top: calc(var(--u) * .4); }
+  p { font: 600 calc(var(--u) * 3.5)/1.35 "Source Serif 4", Georgia, serif; color: #cfcfd5; margin-top: calc(var(--u) * 1.4); padding-top: calc(var(--u) * 1.6); border-top: 1px solid #ffffff24; }
+</style>
+</head>
+<body>
+<div class="top"><span id="t"></span><i id="s"></i></div>
+<h1 id="w"></h1>
+<p id="d"></p>
+<script>
+// word | type | pronunciation | definition   (add your own lines any time)
+const WORDS = `
+petrichor|noun|PET-ry-kor|the earthy smell after rain falls on dry ground
+ephemeral|adjective|ih-FEM-er-ul|lasting only a very short time
+sonder|noun|SON-der|realizing every stranger has a life as full as yours
+halcyon|adjective|HAL-see-un|calm, peaceful and happy, often of times past
+lucid|adjective|LOO-sid|clear and easy to understand; thinking clearly
+gossamer|adjective|GOS-uh-mer|extremely light, thin and delicate
+tenacious|adjective|tuh-NAY-shus|holding on firmly; refusing to give up
+vellichor|noun|VEL-ih-kor|the wistful feeling of a used bookstore
+aplomb|noun|uh-PLOM|calm confidence, especially under pressure
+nadir|noun|NAY-deer|the lowest point of something
+zenith|noun|ZEE-nith|the highest point of something
+sanguine|adjective|SANG-gwin|cheerfully optimistic, even in a tough spot
+cogent|adjective|KOH-jent|clear, logical and convincing
+quixotic|adjective|kwik-SOT-ik|hopeful and romantic in an impractical way
+serendipity|noun|sair-en-DIP-ih-tee|finding something good without looking for it
+laconic|adjective|luh-KON-ik|using very few words
+mellifluous|adjective|muh-LIF-loo-us|smooth and sweet to the ear
+penumbra|noun|peh-NUM-bruh|the soft, partial shadow around a darker one
+limerence|noun|LIM-er-ens|intense, all-consuming infatuation
+alacrity|noun|uh-LAK-rih-tee|cheerful, eager quickness
+insouciant|adjective|in-SOO-see-unt|relaxed and free of worry
+verdant|adjective|VUR-dent|green with grass and plants
+ennui|noun|on-WEE|weary boredom from having nothing to do
+panache|noun|puh-NASH|flamboyant style and confidence
+languid|adjective|LANG-gwid|slow and relaxed, with little energy
+liminal|adjective|LIM-ih-nul|in between; on a threshold
+gambit|noun|GAM-bit|a calculated opening move that risks something
+acumen|noun|AK-yuh-men|the ability to judge well and decide quickly
+effervescent|adjective|ef-er-VES-ent|bubbly; lively and enthusiastic
+stoic|adjective|STOH-ik|enduring hardship without complaint
+palimpsest|noun|PAL-imp-sest|something reused that still shows traces of its past
+crepuscular|adjective|krih-PUS-kyuh-ler|relating to twilight
+bucolic|adjective|byoo-KOL-ik|of pleasant, peaceful countryside
+sagacious|adjective|suh-GAY-shus|wise, with keen judgment
+ebullient|adjective|ih-BUL-yent|overflowing with cheerful energy
+dulcet|adjective|DUL-sit|sweet and soothing to hear
+fortitude|noun|FOR-tih-tood|courage through pain or difficulty
+quotidian|adjective|kwoh-TID-ee-un|ordinary; happening every day
+luminous|adjective|LOO-mih-nus|giving off light; glowing
+obfuscate|verb|OB-fuh-skayt|to make something confusing or unclear
+nonchalant|adjective|non-shuh-LONT|casually calm and unconcerned
+catalyst|noun|KAT-uh-list|something that sparks change
+reverie|noun|REV-uh-ree|a pleasant daydream
+ardent|adjective|AR-dent|passionate and enthusiastic
+capricious|adjective|kuh-PRISH-us|changing suddenly and unpredictably
+equanimity|noun|ek-wuh-NIM-ih-tee|calmness, even in a difficult situation
+nascent|adjective|NAY-sent|just beginning to develop
+wanderlust|noun|WON-der-lust|a strong desire to travel
+erudite|adjective|AIR-yuh-dyte|having or showing great knowledge
+juxtapose|verb|JUK-stuh-pohz|to place side by side for contrast
+fastidious|adjective|fa-STID-ee-us|very careful about detail and neatness
+iridescent|adjective|eer-ih-DES-ent|shimmering with shifting colors
+magnanimous|adjective|mag-NAN-ih-mus|generous and forgiving, even to a rival
+incandescent|adjective|in-kan-DES-ent|glowing with heat; brilliantly bright
+ineffable|adjective|in-EF-uh-bul|too great to be put into words
+zephyr|noun|ZEF-er|a soft, gentle breeze
+resplendent|adjective|rih-SPLEN-dent|dazzling and impressive to look at
+pragmatic|adjective|prag-MAT-ik|focused on what works, not theory
+elucidate|verb|ih-LOO-sih-dayt|to make clear; to explain
+tacit|adjective|TAS-it|understood without being said
+vivacious|adjective|vih-VAY-shus|lively and full of spirit
+maverick|noun|MAV-er-ik|someone who thinks and acts independently
+solace|noun|SOL-is|comfort in a time of sadness
+sublime|adjective|suh-BLYME|so beautiful it inspires awe
+trepidation|noun|trep-ih-DAY-shun|nervousness about what may happen
+ubiquitous|adjective|yoo-BIK-wih-tus|seeming to be everywhere at once
+whimsical|adjective|WIM-zih-kul|playful and fanciful in a charming way
+candor|noun|KAN-der|openness and honesty in speech
+diaphanous|adjective|dy-AF-uh-nus|so light and thin it is nearly see-through
+felicity|noun|fih-LIS-ih-tee|great happiness; a well-chosen expression
+intrepid|adjective|in-TREP-id|fearless and adventurous
+kismet|noun|KIZ-met|fate; destiny
+labyrinthine|adjective|lab-uh-RIN-thin|twisting and complicated, like a maze
+moxie|noun|MOK-see|nerve, energy and determination
+nebulous|adjective|NEB-yuh-lus|vague, hazy or unclear
+opulent|adjective|OP-yuh-lent|rich, luxurious and lavish
+perspicacious|adjective|per-spih-KAY-shus|quick to notice and understand things
+quintessence|noun|kwin-TES-ens|the purest, most perfect example
+raconteur|noun|rak-on-TUR|a person who tells stories well
+serene|adjective|suh-REEN|calm, peaceful and untroubled
+tranquil|adjective|TRANG-kwil|quiet and free from disturbance
+umbrage|noun|UM-brij|offense or annoyance, as in "take umbrage"
+venerable|adjective|VEN-er-uh-bul|respected for age, wisdom or character
+wistful|adjective|WIST-ful|full of quiet, slightly sad longing
+adroit|adjective|uh-DROYT|clever or skillful
+benevolent|adjective|buh-NEV-uh-lent|kind and well-meaning
+cacophony|noun|kuh-KOF-uh-nee|a harsh, jarring mix of sounds
+deft|adjective|DEFT|quick and neatly skillful
+esoteric|adjective|es-uh-TAIR-ik|understood by only a small group
+furtive|adjective|FUR-tiv|done secretly to avoid being noticed
+garrulous|adjective|GAIR-uh-lus|talking a lot, often about little
+hiraeth|noun|HEER-eyeth|deep longing for a home that may be gone
+idyllic|adjective|eye-DIL-ik|picture-perfect and peaceful
+jubilant|adjective|JOO-bih-lunt|joyful and triumphant
+komorebi|noun|koh-moh-REH-bee|Japanese: sunlight filtering through leaves
+lilt|noun|LILT|a pleasant rise and fall in a voice or tune
+meticulous|adjective|muh-TIK-yuh-lus|extremely careful and precise
+nuance|noun|NOO-ahns|a subtle difference in meaning or tone
+opaque|adjective|oh-PAYK|not see-through; hard to understand
+paragon|noun|PAIR-uh-gon|a perfect example of a quality
+resilient|adjective|rih-ZIL-yent|able to recover quickly from setbacks
+savvy|adjective|SAV-ee|shrewd, with practical know-how
+tempest|noun|TEM-pist|a violent storm
+unflappable|adjective|un-FLAP-uh-bul|staying calm no matter what
+vestige|noun|VES-tij|a small trace of something that is gone
+winsome|adjective|WIN-sum|charming in a fresh, innocent way
+yugen|noun|YOO-gen|Japanese: a deep, mysterious sense of beauty
+zeal|noun|ZEEL|great energy for a cause or goal
+ameliorate|verb|uh-MEEL-yuh-rayt|to make something better
+bravado|noun|bruh-VAH-doh|a bold show of confidence, often an act
+clandestine|adjective|klan-DES-tin|kept or done in secret
+dauntless|adjective|DAWNT-lis|fearless and determined
+elation|noun|ih-LAY-shun|great happiness and excitement
+finesse|noun|fih-NES|delicate, impressive skill
+gumption|noun|GUMP-shun|initiative and resourcefulness
+harbinger|noun|HAR-bin-jer|a sign of what is coming
+impetus|noun|IM-pih-tus|the force that gets something moving
+jocular|adjective|JOK-yuh-ler|fond of joking; playful
+kinetic|adjective|kih-NET-ik|relating to motion; full of energy
+`.trim().split("\n").map(l => l.split("|"));
+
+const $ = id => document.getElementById(id);
+const dayNumber = () => { const n = new Date(); return Math.round(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5); };
+let day = dayNumber(), offset = 0;
+function show() {
+  const [w, t, s, d] = WORDS[(day + offset) % WORDS.length];
+  $("w").textContent = w[0].toUpperCase() + w.slice(1);
+  $("t").textContent = t; $("s").textContent = s; $("d").textContent = d[0].toUpperCase() + d.slice(1) + ".";
+}
+document.body.addEventListener("click", () => { offset++; show(); });
+setInterval(() => { const n = dayNumber(); if (n !== day) { day = n; offset = 0; show(); } }, 30000);
+show();
+</script>
+</body>
+</html>
