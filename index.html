@@ -30,125 +30,1502 @@
 <script>
 // word | type | pronunciation | definition   (add your own lines any time)
 const WORDS = `
-petrichor|noun|PET-ry-kor|the earthy smell after rain falls on dry ground
-ephemeral|adjective|ih-FEM-er-ul|lasting only a very short time
-sonder|noun|SON-der|realizing every stranger has a life as full as yours
-halcyon|adjective|HAL-see-un|calm, peaceful and happy, often of times past
-lucid|adjective|LOO-sid|clear and easy to understand; thinking clearly
-gossamer|adjective|GOS-uh-mer|extremely light, thin and delicate
-tenacious|adjective|tuh-NAY-shus|holding on firmly; refusing to give up
-vellichor|noun|VEL-ih-kor|the wistful feeling of a used bookstore
-aplomb|noun|uh-PLOM|calm confidence, especially under pressure
-nadir|noun|NAY-deer|the lowest point of something
-zenith|noun|ZEE-nith|the highest point of something
-sanguine|adjective|SANG-gwin|cheerfully optimistic, even in a tough spot
-cogent|adjective|KOH-jent|clear, logical and convincing
-quixotic|adjective|kwik-SOT-ik|hopeful and romantic in an impractical way
-serendipity|noun|sair-en-DIP-ih-tee|finding something good without looking for it
-laconic|adjective|luh-KON-ik|using very few words
-mellifluous|adjective|muh-LIF-loo-us|smooth and sweet to the ear
-penumbra|noun|peh-NUM-bruh|the soft, partial shadow around a darker one
-limerence|noun|LIM-er-ens|intense, all-consuming infatuation
-alacrity|noun|uh-LAK-rih-tee|cheerful, eager quickness
-insouciant|adjective|in-SOO-see-unt|relaxed and free of worry
-verdant|adjective|VUR-dent|green with grass and plants
-ennui|noun|on-WEE|weary boredom from having nothing to do
-panache|noun|puh-NASH|flamboyant style and confidence
-languid|adjective|LANG-gwid|slow and relaxed, with little energy
-liminal|adjective|LIM-ih-nul|in between; on a threshold
-gambit|noun|GAM-bit|a calculated opening move that risks something
-acumen|noun|AK-yuh-men|the ability to judge well and decide quickly
-effervescent|adjective|ef-er-VES-ent|bubbly; lively and enthusiastic
-stoic|adjective|STOH-ik|enduring hardship without complaint
-palimpsest|noun|PAL-imp-sest|something reused that still shows traces of its past
-crepuscular|adjective|krih-PUS-kyuh-ler|relating to twilight
-bucolic|adjective|byoo-KOL-ik|of pleasant, peaceful countryside
-sagacious|adjective|suh-GAY-shus|wise, with keen judgment
-ebullient|adjective|ih-BUL-yent|overflowing with cheerful energy
-dulcet|adjective|DUL-sit|sweet and soothing to hear
-fortitude|noun|FOR-tih-tood|courage through pain or difficulty
-quotidian|adjective|kwoh-TID-ee-un|ordinary; happening every day
-luminous|adjective|LOO-mih-nus|giving off light; glowing
-obfuscate|verb|OB-fuh-skayt|to make something confusing or unclear
-nonchalant|adjective|non-shuh-LONT|casually calm and unconcerned
-catalyst|noun|KAT-uh-list|something that sparks change
-reverie|noun|REV-uh-ree|a pleasant daydream
-ardent|adjective|AR-dent|passionate and enthusiastic
-capricious|adjective|kuh-PRISH-us|changing suddenly and unpredictably
-equanimity|noun|ek-wuh-NIM-ih-tee|calmness, even in a difficult situation
-nascent|adjective|NAY-sent|just beginning to develop
-wanderlust|noun|WON-der-lust|a strong desire to travel
+ruse|noun|ROOZ|a clever trick
+flummox|verb|FLUM-uks|to completely perplex
+interlude|noun|IN-ter-lood|a break between events
 erudite|adjective|AIR-yuh-dyte|having or showing great knowledge
-juxtapose|verb|JUK-stuh-pohz|to place side by side for contrast
-fastidious|adjective|fa-STID-ee-us|very careful about detail and neatness
-iridescent|adjective|eer-ih-DES-ent|shimmering with shifting colors
-magnanimous|adjective|mag-NAN-ih-mus|generous and forgiving, even to a rival
-incandescent|adjective|in-kan-DES-ent|glowing with heat; brilliantly bright
-ineffable|adjective|in-EF-uh-bul|too great to be put into words
-zephyr|noun|ZEF-er|a soft, gentle breeze
-resplendent|adjective|rih-SPLEN-dent|dazzling and impressive to look at
-pragmatic|adjective|prag-MAT-ik|focused on what works, not theory
-elucidate|verb|ih-LOO-sih-dayt|to make clear; to explain
-tacit|adjective|TAS-it|understood without being said
-vivacious|adjective|vih-VAY-shus|lively and full of spirit
-maverick|noun|MAV-er-ik|someone who thinks and acts independently
-solace|noun|SOL-is|comfort in a time of sadness
-sublime|adjective|suh-BLYME|so beautiful it inspires awe
-trepidation|noun|trep-ih-DAY-shun|nervousness about what may happen
-ubiquitous|adjective|yoo-BIK-wih-tus|seeming to be everywhere at once
-whimsical|adjective|WIM-zih-kul|playful and fanciful in a charming way
-candor|noun|KAN-der|openness and honesty in speech
-diaphanous|adjective|dy-AF-uh-nus|so light and thin it is nearly see-through
-felicity|noun|fih-LIS-ih-tee|great happiness; a well-chosen expression
-intrepid|adjective|in-TREP-id|fearless and adventurous
-kismet|noun|KIZ-met|fate; destiny
-labyrinthine|adjective|lab-uh-RIN-thin|twisting and complicated, like a maze
-moxie|noun|MOK-see|nerve, energy and determination
-nebulous|adjective|NEB-yuh-lus|vague, hazy or unclear
-opulent|adjective|OP-yuh-lent|rich, luxurious and lavish
-perspicacious|adjective|per-spih-KAY-shus|quick to notice and understand things
-quintessence|noun|kwin-TES-ens|the purest, most perfect example
-raconteur|noun|rak-on-TUR|a person who tells stories well
-serene|adjective|suh-REEN|calm, peaceful and untroubled
-tranquil|adjective|TRANG-kwil|quiet and free from disturbance
-umbrage|noun|UM-brij|offense or annoyance, as in "take umbrage"
-venerable|adjective|VEN-er-uh-bul|respected for age, wisdom or character
-wistful|adjective|WIST-ful|full of quiet, slightly sad longing
-adroit|adjective|uh-DROYT|clever or skillful
-benevolent|adjective|buh-NEV-uh-lent|kind and well-meaning
-cacophony|noun|kuh-KOF-uh-nee|a harsh, jarring mix of sounds
-deft|adjective|DEFT|quick and neatly skillful
-esoteric|adjective|es-uh-TAIR-ik|understood by only a small group
-furtive|adjective|FUR-tiv|done secretly to avoid being noticed
-garrulous|adjective|GAIR-uh-lus|talking a lot, often about little
-hiraeth|noun|HEER-eyeth|deep longing for a home that may be gone
-idyllic|adjective|eye-DIL-ik|picture-perfect and peaceful
-jubilant|adjective|JOO-bih-lunt|joyful and triumphant
-komorebi|noun|koh-moh-REH-bee|Japanese: sunlight filtering through leaves
-lilt|noun|LILT|a pleasant rise and fall in a voice or tune
-meticulous|adjective|muh-TIK-yuh-lus|extremely careful and precise
-nuance|noun|NOO-ahns|a subtle difference in meaning or tone
-opaque|adjective|oh-PAYK|not see-through; hard to understand
-paragon|noun|PAIR-uh-gon|a perfect example of a quality
-resilient|adjective|rih-ZIL-yent|able to recover quickly from setbacks
-savvy|adjective|SAV-ee|shrewd, with practical know-how
-tempest|noun|TEM-pist|a violent storm
-unflappable|adjective|un-FLAP-uh-bul|staying calm no matter what
-vestige|noun|VES-tij|a small trace of something that is gone
-winsome|adjective|WIN-sum|charming in a fresh, innocent way
-yugen|noun|YOO-gen|Japanese: a deep, mysterious sense of beauty
-zeal|noun|ZEEL|great energy for a cause or goal
+aberrant|adjective|uh-BAIR-ent|departing from what is normal or expected
+chivalrous|adjective|SHIV-ul-rus|courteous, gallant and honorable
+purport|verb|per-PORT|to claim to be, often falsely
+surly|adjective|SUR-lee|bad-tempered and unfriendly
+portend|verb|por-TEND|to be a warning of
+transcend|verb|tran-SEND|to go beyond the limits of
+coerce|verb|koh-URS|to force by threats or pressure
+meander|verb|mee-AN-der|to wander along a winding path
+commensurate|adjective|kuh-MEN-ser-it|matching in size or degree
+obliterate|verb|uh-BLIT-uh-rayt|to destroy utterly
+quibble|verb|KWIB-ul|to argue over small details
+tirade|noun|TY-rayd|a long, angry speech
+effrontery|noun|ih-FRUN-tuh-ree|shameless boldness
+pulchritude|noun|PUL-krih-tood|physical beauty
+sanguine|adjective|SANG-gwin|cheerfully optimistic, even in a tough spot
+mercenary|adjective|MUR-suh-nair-ee|motivated only by money
+conjecture|noun|kun-JEK-cher|an opinion based on incomplete evidence
+fiasco|noun|fee-AS-koh|a complete, ridiculous failure
+protean|adjective|PROH-tee-un|able to change easily; versatile
+epilogue|noun|EP-uh-log|a closing section of a work
+nemesis|noun|NEM-uh-sis|an unbeatable rival
+resurgence|noun|rih-SUR-jens|a rise again after decline
+hegemony|noun|hih-JEM-uh-nee|dominance of one group over others
+opportune|adjective|op-er-TOON|happening at a good time
 ameliorate|verb|uh-MEEL-yuh-rayt|to make something better
-bravado|noun|bruh-VAH-doh|a bold show of confidence, often an act
+travesty|noun|TRAV-uh-stee|a shockingly false version of something
+staid|adjective|STAYD|serious, respectable and a bit dull
+panacea|noun|pan-uh-SEE-uh|a cure for everything
+nugatory|adjective|NOO-guh-tor-ee|of no value or importance
+insinuate|verb|in-SIN-yoo-ayt|to hint at something unpleasant
+solicitous|adjective|suh-LIS-ih-tus|showing kind concern
+anachronism|noun|uh-NAK-ruh-niz-um|something out of its proper time
+vehement|adjective|VEE-uh-ment|showing forceful feeling
+mercurial|adjective|mer-KYOOR-ee-ul|changing mood suddenly
+traduce|verb|truh-DOOS|to tell lies about someone
+sanctimonious|adjective|sangk-tih-MOH-nee-us|making a show of moral superiority
+tendentious|adjective|ten-DEN-shus|promoting a particular opinion
+jaunty|adjective|JAWN-tee|lively and self-confident
+malfeasance|noun|mal-FEE-zens|wrongdoing by an official
+precipitate|verb|prih-SIP-ih-tayt|to cause to happen suddenly
+cryptic|adjective|KRIP-tik|having a hidden or puzzling meaning
+awry|adverb|uh-RY|away from the planned course
+umbra|noun|UM-bruh|the darkest part of a shadow
+galvanize|verb|GAL-vuh-nyze|to shock or excite into action
+quixotic|adjective|kwik-SOT-ik|hopeful and romantic in an impractical way
+denizen|noun|DEN-ih-zen|an inhabitant of a place
+phlegmatic|adjective|fleg-MAT-ik|calm and unemotional
+genteel|adjective|jen-TEEL|polite and refined
+obdurate|adjective|OB-duh-rit|stubbornly refusing to change
+fracas|noun|FRAY-kus|a noisy quarrel
+evince|verb|ih-VINS|to show clearly
+requisite|adjective|REK-wih-zit|necessary for a purpose
+concomitant|adjective|kun-KOM-ih-tunt|naturally accompanying
+debonair|adjective|deb-uh-NAIR|confident, stylish and charming
+vaunted|adjective|VAWN-tid|highly or boastfully praised
+prattle|verb|PRAT-ul|to talk at length about nothing
+komorebi|noun|koh-moh-REH-bee|Japanese: sunlight filtering through leaves
+satiate|verb|SAY-shee-ayt|to satisfy fully
+unctuous|adjective|UNGK-choo-us|excessively flattering; oily
+pusillanimous|adjective|pyoo-suh-LAN-ih-mus|lacking courage
+expound|verb|ik-SPOWND|to explain in careful detail
+pejorative|adjective|pih-JOR-uh-tiv|expressing disapproval
+allude|verb|uh-LOOD|to refer to something indirectly
+grievous|adjective|GREE-vus|very serious or painful
+concoct|verb|kun-KOKT|to create by mixing or inventing
+aversion|noun|uh-VUR-zhun|a strong dislike
+probity|noun|PROH-bih-tee|strong moral integrity
+disparate|adjective|DIS-per-it|essentially different in kind
+beatific|adjective|bee-uh-TIF-ik|blissfully happy
+canard|noun|kuh-NARD|a false rumor or story
+ensconce|verb|en-SKONS|to settle comfortably and securely
+circuitous|adjective|sir-KYOO-ih-tus|longer than the direct way
+tome|noun|TOHM|a large, scholarly book
+platitude|noun|PLAT-ih-tood|an overused, empty remark
+quiescent|adjective|kwee-ES-ent|quiet and inactive
+palpable|adjective|PAL-puh-bul|so intense it can almost be felt
+egalitarian|adjective|ih-gal-ih-TAIR-ee-un|believing all people are equal
+dalliance|noun|DAL-ee-ens|a brief or casual involvement
+flippant|adjective|FLIP-unt|not showing proper seriousness
+paramount|adjective|PAIR-uh-mownt|more important than anything else
+countenance|noun|KOWN-tuh-nens|a person's face or expression
+proclivity|noun|proh-KLIV-ih-tee|a natural tendency
+decorous|adjective|DEK-er-us|polite and in good taste
+relegate|verb|REL-ih-gayt|to move to a lower position
+discordant|adjective|dis-KOR-dent|clashing; not in harmony
+recrimination|noun|rih-krim-ih-NAY-shun|an accusation made in return
+indefatigable|adjective|in-dih-FAT-ih-guh-bul|never tiring
+xenial|adjective|ZEE-nee-ul|hospitable, especially to strangers
+saccharine|adjective|SAK-er-in|excessively sweet or sentimental
+itinerant|adjective|eye-TIN-er-ent|traveling from place to place
+mutable|adjective|MYOO-tuh-bul|liable to change
+exhort|verb|ig-ZORT|to strongly urge
+flourish|verb|FLUR-ish|to grow or develop vigorously
+vignette|noun|vin-YET|a brief, evocative description
+convoluted|adjective|KON-vuh-loo-tid|complex and difficult to follow
+hackneyed|adjective|HAK-need|overused and unoriginal
+virulent|adjective|VEER-yuh-lent|extremely harmful or hostile
+undulate|verb|UN-juh-layt|to move in smooth waves
+protégé|noun|PROH-tuh-zhay|one guided by an experienced mentor
+laconic|adjective|luh-KON-ik|using very few words
+nocturnal|adjective|nok-TUR-nul|active at night
+excoriate|verb|ek-SKOR-ee-ayt|to criticize very harshly
+aperture|noun|AP-er-cher|an opening or gap that lets light in
+exemplify|verb|ig-ZEM-plih-fy|to be a typical example of
+blight|noun|BLYTE|something that spoils or damages
+vituperative|adjective|vy-TOO-per-uh-tiv|harshly abusive
+gaffe|noun|GAF|an embarrassing social mistake
+fulminate|verb|FUL-mih-nayt|to protest loudly and bitterly
+disseminate|verb|dih-SEM-ih-nayt|to spread widely, as information
+tout|verb|TOWT|to promote energetically
+propriety|noun|pruh-PRY-ih-tee|correct behavior or morals
+inveigle|verb|in-VAY-gul|to persuade by flattery or trickery
+diminutive|adjective|dih-MIN-yuh-tiv|extremely small
+remuneration|noun|rih-myoo-nuh-RAY-shun|payment for work
+liaison|noun|lee-AY-zon|a person who links groups together
+peruse|verb|puh-ROOZ|to read carefully
+ethos|noun|EE-thos|the characteristic spirit of a group
+venerate|verb|VEN-uh-rayt|to regard with great respect
+caricature|noun|KAIR-ih-kuh-cher|an exaggerated, comic portrayal
+effete|adjective|ih-FEET|weak and overrefined
+contrite|adjective|kun-TRYTE|feeling sincere remorse
+impregnable|adjective|im-PREG-nuh-bul|unable to be captured or broken into
+trenchant|adjective|TREN-chunt|sharp, strong and effective
+enamored|adjective|ih-NAM-erd|filled with love or admiration
+reverberate|verb|rih-VUR-buh-rayt|to echo repeatedly
+irascible|adjective|ih-RAS-uh-bul|easily angered
+raze|verb|RAYZ|to completely destroy a building
+sensuous|adjective|SEN-shoo-us|pleasing to the senses
+empirical|adjective|em-PEER-ih-kul|based on observation or experience
+rueful|adjective|ROO-ful|expressing regret with a touch of humor
+capacious|adjective|kuh-PAY-shus|having a lot of space
+ruminate|verb|ROO-mih-nayt|to think deeply about something
+venal|adjective|VEE-nul|open to bribery
+salubrious|adjective|suh-LOO-bree-us|health-giving
+ramification|noun|ram-ih-fih-KAY-shun|a consequence that complicates things
+prestige|noun|preh-STEEZH|respect earned through success
+neologism|noun|nee-OL-uh-jiz-um|a newly coined word
+philanthropy|noun|fih-LAN-thruh-pee|generous giving to good causes
+deliberate|adjective|dih-LIB-er-it|done on purpose; careful and unhurried
+egregious|adjective|ih-GREE-jus|outstandingly bad
+hapless|adjective|HAP-lis|unlucky
+preponderance|noun|prih-PON-der-ens|a greater number or weight
+facade|noun|fuh-SAHD|a front that hides the reality
+paradigm|noun|PAIR-uh-dyme|a model or pattern of thought
+dissemble|verb|dih-SEM-bul|to hide one's true motives
+precipitous|adjective|prih-SIP-ih-tus|dangerously steep
+titanic|adjective|ty-TAN-ik|of enormous size or power
+delineate|verb|dih-LIN-ee-ayt|to describe or outline precisely
+rarefied|adjective|RAIR-uh-fyde|understood by a select few
+morass|noun|muh-RAS|a complicated, messy situation
+coterie|noun|KOH-tuh-ree|a small, exclusive group of friends
+fulsome|adjective|FUL-sum|excessively flattering
+extant|adjective|EK-stunt|still in existence
+gourmand|noun|goor-MAHND|a lover of good food
+duplicity|noun|doo-PLIS-ih-tee|deceitful double-dealing
+trepidation|noun|trep-ih-DAY-shun|nervousness about what may happen
+doctrinaire|adjective|dok-trih-NAIR|stubbornly applying a theory
+scoff|verb|SKOF|to mock with scorn
+compendium|noun|kum-PEN-dee-um|a concise but complete collection
+derogatory|adjective|dih-ROG-uh-tor-ee|insulting or disrespectful
+faction|noun|FAK-shun|a dissenting group within a larger one
+docile|adjective|DOS-ul|easy to manage or teach
+integral|adjective|IN-tih-grul|essential to the whole
+daunt|verb|DAWNT|to intimidate or discourage
+halcyon|adjective|HAL-see-un|calm, peaceful and happy, often of times past
+imbibe|verb|im-BYBE|to drink or absorb
+peccadillo|noun|pek-uh-DIL-oh|a small, forgivable fault
+spartan|adjective|SPAR-ten|simple and without comfort
+litany|noun|LIT-uh-nee|a long, repetitive list
+wanton|adjective|WON-ten|deliberate and unprovoked
+preeminent|adjective|pree-EM-ih-nent|surpassing all others
+imperious|adjective|im-PEER-ee-us|arrogantly commanding
+efface|verb|ih-FAYS|to erase; to make inconspicuous
+curtail|verb|ker-TAYL|to cut short or limit
+epigram|noun|EP-ih-gram|a short, witty remark or poem
+herald|verb|HAIR-uld|to announce or signal the arrival of
+credence|noun|KREE-dens|belief that something is true
+tempest|noun|TEM-pist|a violent storm
+impermeable|adjective|im-PUR-mee-uh-bul|not letting fluid pass through
+miasma|noun|my-AZ-muh|an unpleasant, oppressive atmosphere
+inane|adjective|ih-NAYN|silly and meaningless
+rescind|verb|rih-SIND|to cancel or take back
+acerbic|adjective|uh-SUR-bik|sharp and biting in tone
+untoward|adjective|un-tuh-WORD|unexpected and inappropriate
+impugn|verb|im-PYOON|to call into question
+perturb|verb|per-TURB|to make anxious or uneasy
+repose|noun|rih-POHZ|a state of rest or calm
+translucent|adjective|tranz-LOO-sent|letting some light through
+vex|verb|VEKS|to annoy or worry
+stupefy|verb|STOO-puh-fy|to astonish or stun
+visage|noun|VIZ-ij|a person's face
+mendicant|noun|MEN-dih-kunt|a beggar
+obsequious|adjective|ub-SEE-kwee-us|too eager to please or obey
+complacent|adjective|kum-PLAY-sent|smugly satisfied with how things are
+irreverent|adjective|ih-REV-er-ent|lacking respect for serious things
+farcical|adjective|FAR-sih-kul|ridiculously absurd
+ingratiate|verb|in-GRAY-shee-ayt|to work to win someone's favor
+comely|adjective|KUM-lee|pleasant to look at
+inundate|verb|IN-un-dayt|to overwhelm; to flood
+synergy|noun|SIN-er-jee|combined effect greater than the parts
+eminent|adjective|EM-ih-nent|respected and distinguished
+kismet|noun|KIZ-met|fate; destiny
+debacle|noun|dih-BAH-kul|a sudden, humiliating failure
+pervasive|adjective|per-VAY-siv|spreading through every part
+supercilious|adjective|soo-per-SIL-ee-us|behaving as if superior to others
+peripatetic|adjective|pair-ih-puh-TET-ik|traveling from place to place
+disquiet|noun|dis-KWY-it|a feeling of worry or unease
+stipulate|verb|STIP-yuh-layt|to demand as part of an agreement
+minatory|adjective|MIN-uh-tor-ee|expressing a threat
+renowned|adjective|rih-NOWND|widely known and admired
+encroach|verb|en-KROHCH|to intrude gradually
+turpitude|noun|TUR-pih-tood|wickedness
+luminous|adjective|LOO-mih-nus|giving off light; glowing
+resplendent|adjective|rih-SPLEN-dent|dazzling and impressive to look at
+avuncular|adjective|uh-VUNG-kyuh-ler|kind, like a friendly uncle
+paradox|noun|PAIR-uh-doks|a contradiction that may hold truth
+antipathy|noun|an-TIP-uh-thee|a deep-seated dislike
+cantankerous|adjective|kan-TANG-ker-us|bad-tempered and argumentative
+rapprochement|noun|ra-prohsh-MAHN|a return to friendly relations
+cardinal|adjective|KAR-dih-nul|of the greatest importance
+pundit|noun|PUN-dit|an expert who gives opinions publicly
+implicit|adjective|im-PLIS-it|suggested but not stated
+desolate|adjective|DES-uh-lit|empty, bleak and lonely
+obviate|verb|OB-vee-ayt|to remove the need for
+pontificate|verb|pon-TIF-ih-kayt|to speak in a pompous way
+ornate|adjective|or-NAYT|elaborately decorated
+precocious|adjective|prih-KOH-shus|showing talent at an early age
+expansive|adjective|ik-SPAN-siv|covering a wide area; open and generous
+burnish|verb|BUR-nish|to polish; to enhance
+lionize|verb|LY-uh-nyze|to treat as a celebrity
+hallowed|adjective|HAL-ohd|holy or greatly honored
+metamorphosis|noun|met-uh-MOR-fuh-sis|a complete transformation
+lurid|adjective|LOOR-id|shockingly vivid
+anomaly|noun|uh-NOM-uh-lee|something that deviates from the norm
+officious|adjective|uh-FISH-us|bossy about unimportant things
+thespian|noun|THES-pee-un|an actor
+fatuous|adjective|FACH-oo-us|silly and pointless
+venerable|adjective|VEN-er-uh-bul|respected for age, wisdom or character
+coruscate|verb|KOR-uh-skayt|to sparkle or flash with light
+facetious|adjective|fuh-SEE-shus|treating serious matters with humor
+gossamer|adjective|GOS-uh-mer|extremely light, thin and delicate
+furor|noun|FYOOR-or|widespread outrage or excitement
+saturnine|adjective|SAT-er-nyne|gloomy and brooding
+lament|verb|luh-MENT|to express deep grief
+smitten|adjective|SMIT-en|deeply attracted
+palatable|adjective|PAL-uh-tuh-bul|pleasant to taste; acceptable
+illuminate|verb|ih-LOO-mih-nayt|to light up; to clarify
+menagerie|noun|muh-NAJ-uh-ree|a varied collection, often of animals
+espouse|verb|ih-SPOWZ|to adopt or support a cause
+junket|noun|JUNG-kit|a pleasure trip at someone else's expense
+bespoke|adjective|bih-SPOHK|custom-made to order
+pragmatic|adjective|prag-MAT-ik|focused on what works, not theory
+abstemious|adjective|ab-STEE-mee-us|restrained in eating and drinking
+feign|verb|FAYN|to pretend to feel or have
+composure|noun|kum-POH-zher|calm self-control
+felicitous|adjective|fih-LIS-ih-tus|well chosen; pleasingly apt
+refute|verb|rih-FYOOT|to prove wrong
+unabashed|adjective|un-uh-BASHT|not embarrassed
+distill|verb|dih-STIL|to extract the essential meaning
+illicit|adjective|ih-LIS-it|forbidden by law or custom
+plethora|noun|PLETH-er-uh|an excessive amount
+scourge|noun|SKURJ|a cause of great suffering
+corroborate|verb|kuh-ROB-uh-rayt|to support with evidence
+unorthodox|adjective|un-OR-thuh-doks|different from what is usual
+crux|noun|KRUKS|the most important or decisive point
+adulation|noun|aj-uh-LAY-shun|excessive admiration or praise
+exigent|adjective|EK-sih-jent|pressing and demanding
+palette|noun|PAL-it|a range of colors
+jejune|adjective|jih-JOON|naive, simplistic or dull
+affectation|noun|af-ek-TAY-shun|artificial behavior meant to impress
+volatile|adjective|VOL-uh-tul|likely to change suddenly
+reservoir|noun|REZ-er-vwahr|a large supply or store
+deprecate|verb|DEP-rih-kayt|to express disapproval of
+reciprocate|verb|rih-SIP-ruh-kayt|to give or feel in return
+muse|verb|MYOOZ|to think deeply and quietly
+winsome|adjective|WIN-sum|charming in a fresh, innocent way
+expunge|verb|ik-SPUNJ|to erase or remove completely
+lugubrious|adjective|luh-GOO-bree-us|exaggeratedly mournful
+ebullient|adjective|ih-BUL-yent|overflowing with cheerful energy
+benign|adjective|bih-NYNE|gentle and harmless
+omniscient|adjective|om-NISH-ent|knowing everything
+wily|adjective|WY-lee|skilled at gaining an advantage
+prolific|adjective|pruh-LIF-ik|producing a great deal
+stagnant|adjective|STAG-nunt|not moving or developing
+fortuitous|adjective|for-TOO-ih-tus|happening by lucky chance
+commodious|adjective|kuh-MOH-dee-us|roomy and comfortable
+rapacious|adjective|ruh-PAY-shus|aggressively greedy
+lambaste|verb|lam-BAYST|to criticize severely
+exacerbate|verb|ig-ZAS-er-bayt|to make a problem worse
+pedantic|adjective|pih-DAN-tik|overly concerned with small rules
+veneer|noun|vuh-NEER|an attractive surface hiding something
+permeate|verb|PUR-mee-ayt|to spread throughout
+semblance|noun|SEM-blens|an outward appearance
+homogeneous|adjective|hoh-muh-JEE-nee-us|all of the same kind
+wrath|noun|RATH|extreme anger
+exemplary|adjective|ig-ZEM-pluh-ree|serving as an excellent model
+flamboyant|adjective|flam-BOY-ent|confidently showy
+articulate|adjective|ar-TIK-yuh-lit|able to express ideas clearly
+yugen|noun|YOO-gen|Japanese: a deep, mysterious sense of beauty
+besmirch|verb|bih-SMURCH|to damage someone's reputation
+craven|adjective|KRAY-ven|cowardly
+incongruous|adjective|in-KONG-groo-us|out of place; not fitting in
+melancholy|noun|MEL-un-kol-ee|a deep, thoughtful sadness
+sobriquet|noun|SOH-brih-kay|a nickname
+desiccate|verb|DES-ih-kayt|to dry out completely
+feisty|adjective|FY-stee|lively, spirited and determined
+panegyric|noun|pan-ih-JEER-ik|a speech of high praise
+facile|adjective|FAS-ul|too simple; achieved without effort
+minutiae|noun|mih-NOO-shee-ee|small, precise details
+penury|noun|PEN-yuh-ree|extreme poverty
+hyperbole|noun|hy-PUR-buh-lee|deliberate exaggeration
+gumption|noun|GUMP-shun|initiative and resourcefulness
+decry|verb|dih-KRY|to publicly denounce
+immaculate|adjective|ih-MAK-yuh-lit|perfectly clean or flawless
+forbearance|noun|for-BAIR-ens|patient self-control
+apposite|adjective|AP-uh-zit|strikingly appropriate
+forsake|verb|for-SAYK|to abandon
+ardent|adjective|AR-dent|passionate and enthusiastic
+oscillate|verb|OS-uh-layt|to swing back and forth
+exude|verb|ig-ZOOD|to display a quality strongly
+polymath|noun|POL-ee-math|a person of wide-ranging knowledge
+equable|adjective|EK-wuh-bul|even-tempered and steady
+omnipotent|adjective|om-NIP-uh-tent|having unlimited power
+bastion|noun|BAS-chun|a stronghold of a principle or activity
+synopsis|noun|sih-NOP-sis|a brief summary
+treacherous|adjective|TRECH-er-us|disloyal; full of hidden danger
+discern|verb|dih-SURN|to perceive or recognize clearly
+ascendancy|noun|uh-SEN-den-see|a position of dominance
+idiosyncrasy|noun|id-ee-oh-SING-kruh-see|a peculiar personal habit
+ancillary|adjective|AN-suh-lair-ee|providing extra support
+inure|verb|in-YOOR|to accustom to something unpleasant
+magniloquent|adjective|mag-NIL-uh-kwent|speaking in a grand style
+tortuous|adjective|TOR-choo-us|full of twists and turns
+humility|noun|hyoo-MIL-ih-tee|a modest view of one's importance
+inept|adjective|ih-NEPT|lacking skill
+congenial|adjective|kun-JEE-nee-ul|pleasant because suited to your tastes
+insipid|adjective|in-SIP-id|lacking flavor or interest
+unflappable|adjective|un-FLAP-uh-bul|staying calm no matter what
+antithesis|noun|an-TITH-uh-sis|the direct opposite
+furtive|adjective|FUR-tiv|done secretly to avoid being noticed
+sangfroid|noun|sahn-FRWAH|coolness under pressure
+putative|adjective|PYOO-tuh-tiv|generally supposed to be
+animosity|noun|an-ih-MOS-ih-tee|strong hostility
+plaintive|adjective|PLAYN-tiv|sounding sad and mournful
+vie|verb|VY|to compete eagerly
+crescendo|noun|kruh-SHEN-doh|a gradual increase toward a peak
+frenetic|adjective|fruh-NET-ik|fast and wildly energetic
+beleaguered|adjective|bih-LEE-gerd|under constant pressure or attack
+incipient|adjective|in-SIP-ee-ent|beginning to appear
+fledgling|noun|FLEJ-ling|someone new and inexperienced
+bucolic|adjective|byoo-KOL-ik|of pleasant, peaceful countryside
+credulous|adjective|KREJ-uh-lus|too ready to believe things
+effervescent|adjective|ef-er-VES-ent|bubbly; lively and enthusiastic
+trite|adjective|TRYTE|overused and lacking freshness
+sinuous|adjective|SIN-yoo-us|having many smooth curves
+transgress|verb|tranz-GRES|to go beyond a moral or legal limit
+intractable|adjective|in-TRAK-tuh-bul|hard to control or solve
+jocular|adjective|JOK-yuh-ler|fond of joking; playful
+stoic|adjective|STOH-ik|enduring hardship without complaint
+astute|adjective|uh-STOOT|shrewd and quick to see an advantage
+taciturn|adjective|TAS-ih-turn|saying very little
+fealty|noun|FEE-ul-tee|sworn loyalty
+guile|noun|GYLE|sly or cunning intelligence
+laggard|noun|LAG-erd|one who falls behind
+palimpsest|noun|PAL-imp-sest|something reused that still shows traces of its past
+duress|noun|doo-RES|threats used to force someone
+pernicious|adjective|per-NISH-us|harmful in a gradual way
+autonomy|noun|aw-TON-uh-mee|the freedom to govern oneself
+evocative|adjective|ih-VOK-uh-tiv|bringing strong images or feelings to mind
+histrionic|adjective|his-tree-ON-ik|overly dramatic
+pristine|adjective|PRIS-teen|perfectly clean and unspoiled
+vicissitude|noun|vih-SIS-ih-tood|a change of fortune
+codify|verb|KOD-ih-fy|to arrange into a clear system
+viscous|adjective|VIS-kus|thick and sticky
+enthrall|verb|en-THRAWL|to capture complete attention
+travail|noun|truh-VAYL|painful or laborious effort
+eloquent|adjective|EL-uh-kwent|fluent and persuasive
+ambrosial|adjective|am-BROH-zhul|exceptionally pleasing to taste or smell
+pinnacle|noun|PIN-uh-kul|the most successful point
+deferential|adjective|def-uh-REN-shul|showing respect
+prevaricate|verb|prih-VAIR-ih-kayt|to avoid telling the truth
+abeyance|noun|uh-BAY-ens|a state of temporary inactivity
+fusillade|noun|FYOO-suh-lahd|a rapid series of shots or remarks
+microcosm|noun|MY-kruh-koz-um|a small version of something larger
+forte|noun|FOR-tay|a person's strong point
+infinitesimal|adjective|in-fin-ih-TES-ih-mul|extremely small
+temperate|adjective|TEM-per-it|mild and moderate
+repartee|noun|rep-ar-TEE|quick, witty conversation
+knell|noun|NEL|the sound of a bell; an omen of an end
+labyrinthine|adjective|lab-uh-RIN-thin|twisting and complicated, like a maze
+malevolent|adjective|muh-LEV-uh-lent|wishing evil on others
+reprehensible|adjective|rep-rih-HEN-suh-bul|deserving condemnation
+aplomb|noun|uh-PLOM|calm confidence, especially under pressure
+depraved|adjective|dih-PRAYVD|morally corrupt
+asunder|adverb|uh-SUN-der|into separate pieces
+ponderous|adjective|PON-der-us|slow and clumsy from weight
+surmount|verb|ser-MOWNT|to overcome
+foreboding|noun|for-BOH-ding|a sense that something bad will happen
+pittance|noun|PIT-ens|a very small amount of money
+endow|verb|en-DOW|to provide with a quality or gift
+bellicose|adjective|BEL-ih-kohs|eager to fight
+dearth|noun|DURTH|a scarcity or lack
+belligerent|adjective|buh-LIJ-er-ent|hostile and aggressive
+discrepancy|noun|dih-SKREP-un-see|a difference between things that should match
+buttress|verb|BUT-ris|to support or strengthen
+esoteric|adjective|es-uh-TAIR-ik|understood by only a small group
+discombobulate|verb|dis-kum-BOB-yuh-layt|to confuse or upset
+somber|adjective|SOM-ber|dark, gloomy or serious
+aspersion|noun|uh-SPUR-zhun|a damaging or insulting remark
+fervor|noun|FUR-ver|intense and passionate feeling
+odyssey|noun|OD-ih-see|a long, eventful journey
+cognizant|adjective|KOG-nih-zunt|having awareness or knowledge
+valiant|adjective|VAL-yent|showing courage
+reticent|adjective|RET-ih-sent|unwilling to speak freely
+boon|noun|BOON|a timely benefit
+tenet|noun|TEN-it|a central principle or belief
+myriad|adjective|MEER-ee-ud|countless in number
+timorous|adjective|TIM-er-us|nervous and easily frightened
+oblique|adjective|oh-BLEEK|indirect; slanting
+iconoclast|noun|eye-KON-uh-klast|one who attacks cherished beliefs
+myopic|adjective|my-OP-ik|shortsighted
+succinct|adjective|suk-SINGKT|briefly and clearly expressed
+magnate|noun|MAG-nayt|a wealthy, influential businessperson
+pivotal|adjective|PIV-uh-tul|of crucial importance
+cogent|adjective|KOH-jent|clear, logical and convincing
+lithe|adjective|LYTHE|gracefully flexible
+beguile|verb|bih-GYLE|to charm, sometimes deceptively
+recondite|adjective|REK-un-dyte|little known; obscure
+demagogue|noun|DEM-uh-gog|a leader who appeals to prejudice
+asinine|adjective|AS-uh-nyne|extremely foolish
+estranged|adjective|ih-STRAYNJD|no longer close or friendly
+clemency|noun|KLEM-en-see|mercy or leniency
+onus|noun|OH-nus|a duty or responsibility
+intransigent|adjective|in-TRAN-sih-jent|refusing to compromise
+abhor|verb|ab-HOR|to regard with deep disgust
+dissuade|verb|dih-SWAYD|to persuade someone not to do something
+fathom|verb|FATH-um|to understand after much thought
+transfix|verb|trans-FIKS|to hold motionless with wonder or fear
+variegated|adjective|VAIR-ee-uh-gay-tid|having patches of different colors
+invigorate|verb|in-VIG-uh-rayt|to fill with energy
+sublimate|verb|SUB-lih-mayt|to redirect an impulse into something better
+flotsam|noun|FLOT-sum|floating wreckage; odds and ends
+supine|adjective|soo-PYNE|lying face upward; passive
+implore|verb|im-PLOR|to beg earnestly
+reverie|noun|REV-uh-ree|a pleasant daydream
+pastoral|adjective|PAS-ter-ul|relating to peaceful country life
+inquisitive|adjective|in-KWIZ-ih-tiv|curious and eager to learn
+posthumous|adjective|POS-chuh-mus|happening after death
+inveterate|adjective|in-VET-er-it|firmly established by long habit
+sporadic|adjective|spuh-RAD-ik|happening at irregular intervals
+amicable|adjective|AM-ih-kuh-bul|friendly, without serious disagreement
+milieu|noun|meel-YUH|a social environment
+behemoth|noun|bih-HEE-muth|something enormous
+abate|verb|uh-BAYT|to become less intense
+momentous|adjective|moh-MEN-tus|of great importance
+dolorous|adjective|DOH-ler-us|full of sorrow
+effulgent|adjective|ih-FUL-jent|shining brightly; radiant
+verisimilitude|noun|vair-ih-sih-MIL-ih-tood|the appearance of being true
+eulogy|noun|YOO-luh-jee|a speech praising someone who has died
+quintessence|noun|kwin-TES-ens|the purest, most perfect example
+steadfast|adjective|STED-fast|firmly loyal and unwavering
+interminable|adjective|in-TUR-mih-nuh-bul|seeming to never end
+versatile|adjective|VUR-suh-tul|able to adapt to many uses
+innuendo|noun|in-yoo-EN-doh|an indirect, often suggestive remark
+dulcet|adjective|DUL-sit|sweet and soothing to hear
+zeitgeist|noun|ZYTE-gyste|the defining spirit of an era
+languid|adjective|LANG-gwid|slow and relaxed, with little energy
+inviolable|adjective|in-VY-uh-luh-bul|never to be broken or dishonored
+panoply|noun|PAN-uh-plee|an impressive collection
+nonpareil|adjective|non-puh-REL|having no equal
+unruly|adjective|un-ROO-lee|disorderly and hard to control
+deleterious|adjective|del-ih-TEER-ee-us|causing harm or damage
+munificent|adjective|myoo-NIF-ih-sent|extremely generous
+pensive|adjective|PEN-siv|deep in serious thought
+largesse|noun|lar-JES|generous giving
+azure|adjective|AZH-er|bright blue, like a clear sky
+minuscule|adjective|MIN-uh-skyool|extremely tiny
+latent|adjective|LAY-tent|present but hidden
+vapid|adjective|VAP-id|dull and offering nothing stimulating
+ineluctable|adjective|in-ih-LUK-tuh-bul|unable to be avoided
+terse|adjective|TURS|brief, sometimes rudely so
+castigate|verb|KAS-tih-gayt|to criticize severely
+enrapture|verb|en-RAP-cher|to give intense delight
+whimsical|adjective|WIM-zih-kul|playful and fanciful in a charming way
+implacable|adjective|im-PLAK-uh-bul|impossible to calm or satisfy
+canny|adjective|KAN-ee|shrewd, especially with money
+impudent|adjective|IM-pyuh-dent|boldly disrespectful
+premonition|noun|prem-uh-NISH-un|a feeling that something will happen
+squander|verb|SKWON-der|to waste foolishly
+digress|verb|dy-GRES|to wander from the main subject
+ennui|noun|on-WEE|weary boredom from having nothing to do
+diffuse|verb|dih-FYOOZ|to spread widely
+audacious|adjective|aw-DAY-shus|boldly daring
+delectable|adjective|dih-LEK-tuh-bul|delicious or delightful
+fallow|adjective|FAL-oh|inactive but with future potential
+petulant|adjective|PECH-uh-lent|childishly bad-tempered
+dapper|adjective|DAP-er|neat and stylish in dress
+gravitas|noun|GRAV-ih-tahs|dignified seriousness
+conciliatory|adjective|kun-SIL-ee-uh-tor-ee|meant to make peace
+morose|adjective|muh-ROHS|gloomy and ill-tempered
+tedium|noun|TEE-dee-um|the state of being boring
+slake|verb|SLAYK|to satisfy a thirst or desire
+appease|verb|uh-PEEZ|to calm someone by giving in
+labile|adjective|LAY-byle|easily changed; unstable
+virtuoso|noun|vur-choo-OH-soh|a person of outstanding skill
+askance|adverb|uh-SKANS|with suspicion or disapproval
+nimble|adjective|NIM-bul|quick and light in movement or thought
+malign|verb|muh-LYNE|to speak ill of unfairly
+disheveled|adjective|dih-SHEV-uld|untidy in appearance
+inherent|adjective|in-HAIR-ent|existing as a natural part
+tempestuous|adjective|tem-PES-choo-us|full of stormy emotion
+droll|adjective|DROHL|amusing in an odd, dry way
+stolid|adjective|STOL-id|calm and showing little emotion
+harrowing|adjective|HAIR-oh-ing|deeply distressing
+mawkish|adjective|MAW-kish|sickly sentimental
+truculent|adjective|TRUK-yuh-lent|eager to fight or argue
+subversive|adjective|sub-VUR-siv|seeking to undermine authority
+welter|noun|WEL-ter|a confused mass
+temporal|adjective|TEM-per-ul|relating to time or worldly affairs
+piquant|adjective|PEE-kunt|pleasantly sharp or stimulating
+torrid|adjective|TOR-id|very hot; passionate
+preposterous|adjective|prih-POS-ter-us|utterly absurd
+tantalize|verb|TAN-tuh-lyze|to tease with something out of reach
+emendation|noun|ee-men-DAY-shun|a correction to a text
+zealous|adjective|ZEL-us|passionately devoted to a cause
+bevy|noun|BEV-ee|a large group
+ostentatious|adjective|os-ten-TAY-shus|showy, designed to impress
+cachet|noun|ka-SHAY|prestige or respect
+rudimentary|adjective|roo-duh-MEN-tuh-ree|basic or undeveloped
+spectral|adjective|SPEK-trul|ghostly
+oblivious|adjective|uh-BLIV-ee-us|unaware of what is happening
+cordial|adjective|KOR-jul|warm and polite
+dilapidated|adjective|dih-LAP-ih-day-tid|run-down from neglect
+egress|noun|EE-gres|a way out; an exit
+apogee|noun|AP-uh-jee|the highest point or climax
+expedite|verb|EK-spih-dyte|to make happen faster
+adamant|adjective|AD-uh-ment|refusing to be persuaded
+mien|noun|MEEN|a person's manner or appearance
+incorrigible|adjective|in-KOR-ih-juh-bul|beyond correction or reform
+cerulean|adjective|suh-ROO-lee-un|deep sky blue
+gustatory|adjective|GUS-tuh-tor-ee|relating to taste
+aggrandize|verb|uh-GRAN-dyze|to make seem greater or more powerful
+futile|adjective|FYOO-tul|having no useful result
+redolent|adjective|RED-uh-lent|strongly suggestive; fragrant
+servile|adjective|SUR-vul|too willing to serve others
+incandescent|adjective|in-kan-DES-ent|glowing with heat; brilliantly bright
+deft|adjective|DEFT|quick and neatly skillful
+augur|verb|AW-ger|to be a sign of a future outcome
+savoir faire|noun|SAV-wahr-FAIR|the ability to act well in any situation
+vociferous|adjective|voh-SIF-er-us|loud and forceful in opinion
+monolithic|adjective|mon-uh-LITH-ik|massive, uniform and slow to change
+indignant|adjective|in-DIG-nunt|angry at something unfair
+renounce|verb|rih-NOWNS|to formally give up
+impartial|adjective|im-PAR-shul|treating all sides equally
+debilitate|verb|dih-BIL-ih-tayt|to make weak
+partisan|adjective|PAR-tih-zun|strongly favoring one side
+recapitulate|verb|ree-kuh-PICH-uh-layt|to summarize the main points
+epiphany|noun|ih-PIF-uh-nee|a sudden, striking realization
+tête-à-tête|noun|tet-uh-TET|a private conversation between two
+viable|adjective|VY-uh-bul|capable of working successfully
+bourgeois|adjective|boor-ZHWAH|conventionally middle class
+amenable|adjective|uh-MEE-nuh-bul|willing to be persuaded or guided
+grandeur|noun|GRAN-jer|impressive magnificence
+militate|verb|MIL-ih-tayt|to be a strong factor against
+holistic|adjective|hoh-LIS-tik|considering the whole, not just parts
+spurn|verb|SPURN|to reject with scorn
 clandestine|adjective|klan-DES-tin|kept or done in secret
-dauntless|adjective|DAWNT-lis|fearless and determined
+magnanimous|adjective|mag-NAN-ih-mus|generous and forgiving, even to a rival
+cavalcade|noun|KAV-ul-kayd|a procession or dramatic series
+prodigy|noun|PROD-ih-jee|a young person with exceptional talent
+disingenuous|adjective|dis-in-JEN-yoo-us|not candid or sincere
+longevity|noun|lon-JEV-ih-tee|long life or duration
+inimitable|adjective|ih-NIM-ih-tuh-bul|too unique to copy
+fleeting|adjective|FLEE-ting|passing very quickly
+schism|noun|SKIZ-um|a split between opposing groups
+felicity|noun|fih-LIS-ih-tee|great happiness; a well-chosen expression
+subterfuge|noun|SUB-ter-fyooj|deception used to reach a goal
+debase|verb|dih-BAYS|to lower in quality or value
+brusque|adjective|BRUSK|abrupt and blunt in manner
+kindred|adjective|KIN-drid|similar in nature or spirit
+mesmerize|verb|MEZ-muh-ryze|to hold spellbound
+qualm|noun|KWAHM|an uneasy feeling of doubt
+vanguard|noun|VAN-gard|the leading position in a movement
+derelict|adjective|DAIR-uh-likt|abandoned and falling apart
+contrive|verb|kun-TRYVE|to bring about with clever planning
+stratagem|noun|STRAT-uh-jem|a clever plan to outwit someone
+nefarious|adjective|nih-FAIR-ee-us|wicked or criminal
+irrefutable|adjective|ih-REF-yuh-tuh-bul|impossible to deny
+accolade|noun|AK-uh-layd|an award or expression of high praise
+complaisant|adjective|kum-PLAY-sent|willing to please others
+loath|adjective|LOHTH|reluctant; unwilling
+vanquish|verb|VANG-kwish|to defeat thoroughly
+dilettante|noun|DIL-ih-tahnt|one who dabbles without deep knowledge
+spurious|adjective|SPYOOR-ee-us|false or fake
+utilitarian|adjective|yoo-til-ih-TAIR-ee-un|practical rather than attractive
+detritus|noun|dih-TRY-tus|waste or debris
+libation|noun|ly-BAY-shun|a drink, or one poured as an offering
+dour|adjective|DOWR|stern and gloomy
+endemic|adjective|en-DEM-ik|native or common to a certain place
+manifold|adjective|MAN-ih-fohld|many and varied
+anodyne|adjective|AN-uh-dyne|unlikely to offend; soothing
+modicum|noun|MOD-ih-kum|a small amount
+acumen|noun|AK-yuh-men|the ability to judge well and decide quickly
+tactile|adjective|TAK-tul|relating to touch
+enormity|noun|ih-NOR-mih-tee|great scale or seriousness of something bad
+respite|noun|RES-pit|a short period of rest
+surreptitious|adjective|sur-up-TISH-us|kept secret to avoid notice
+impunity|noun|im-PYOO-nih-tee|freedom from punishment
+abjure|verb|ab-JOOR|to formally renounce a belief or claim
+caustic|adjective|KAW-stik|bitingly sarcastic; corrosive
+epicurean|adjective|ep-ih-KYOOR-ee-un|devoted to fine food and pleasure
+glib|adjective|GLIB|fluent but insincere
+forthright|adjective|FORTH-ryte|direct and outspoken
+adumbrate|verb|AD-um-brayt|to outline faintly; to foreshadow
+unwavering|adjective|un-WAY-ver-ing|steady and resolute
+redundant|adjective|rih-DUN-dent|no longer needed; repetitive
+malice|noun|MAL-is|the desire to cause harm
+allegory|noun|AL-uh-gor-ee|a story with a hidden symbolic meaning
+nuance|noun|NOO-ahns|a subtle difference in meaning or tone
+fetter|verb|FET-er|to restrain or restrict
+legerdemain|noun|lej-er-duh-MAYN|sleight of hand; skillful deception
+avarice|noun|AV-er-is|extreme greed for wealth
+posterity|noun|po-STAIR-ih-tee|future generations
+sparse|adjective|SPARS|thinly scattered
+introspective|adjective|in-truh-SPEK-tiv|examining one's own thoughts
+dormant|adjective|DOR-ment|inactive but able to awaken
+reprieve|noun|rih-PREEV|a temporary relief
+juncture|noun|JUNGK-cher|a critical point in time
+éclat|noun|ay-KLAH|brilliant display or success
+perfidious|adjective|per-FID-ee-us|treacherous and disloyal
+alacrity|noun|uh-LAK-rih-tee|cheerful, eager quickness
+elegiac|adjective|el-ih-JY-ik|expressing sorrow for the past
+tangible|adjective|TAN-juh-bul|real and able to be touched
+repertoire|noun|REP-er-twahr|the full set of skills one can perform
+atrophy|verb|AT-ruh-fee|to waste away from lack of use
+expedient|adjective|ik-SPEE-dee-ent|convenient, though not always right
+vitriolic|adjective|vit-ree-OL-ik|bitterly hostile
+recluse|noun|REK-loos|a person who lives in solitude
+sylvan|adjective|SIL-vun|relating to the woods
+profound|adjective|pruh-FOWND|very deep or insightful
+symbiotic|adjective|sim-by-OT-ik|mutually beneficial
+equivocal|adjective|ih-KWIV-uh-kul|open to more than one meaning
+inchoate|adjective|in-KOH-it|just begun and not fully formed
+chasm|noun|KAZ-um|a deep gap or division
+lexicon|noun|LEK-sih-kon|the vocabulary of a language or person
+rococo|adjective|ruh-KOH-koh|elaborately ornamental
+baleful|adjective|BAYL-ful|threatening harm; menacing
+impertinent|adjective|im-PUR-tih-nent|rude and disrespectful
+vigilant|adjective|VIJ-ih-lent|watchful for danger
+transmute|verb|tranz-MYOOT|to change in form or nature
+nonplussed|adjective|non-PLUST|so surprised as to be unsure how to react
+emollient|adjective|ih-MOL-yent|softening or soothing
+ubiquitous|adjective|yoo-BIK-wih-tus|seeming to be everywhere at once
+embroil|verb|em-BROYL|to involve in conflict
+serendipity|noun|sair-en-DIP-ih-tee|finding something good without looking for it
+lucrative|adjective|LOO-kruh-tiv|producing a great profit
+fallacious|adjective|fuh-LAY-shus|based on a mistaken belief
+gauche|adjective|GOHSH|socially awkward
+neophyte|noun|NEE-uh-fyte|a beginner
+proselytize|verb|PROS-uh-lih-tyze|to try to convert others
+insatiable|adjective|in-SAY-shuh-bul|impossible to satisfy
+rancor|noun|RANG-ker|long-lasting bitterness
+consensus|noun|kun-SEN-sus|general agreement
+repudiate|verb|rih-PYOO-dee-ayt|to refuse to accept
+ambivalent|adjective|am-BIV-uh-lent|having mixed feelings
+unscathed|adjective|un-SKAYTHD|not harmed
+adroit|adjective|uh-DROYT|clever or skillful
+prudent|adjective|PROO-dent|acting with care for the future
+overt|adjective|oh-VURT|done openly
+sentinel|noun|SEN-tih-nul|one who keeps watch
+veritable|adjective|VAIR-ih-tuh-bul|being truly so called
+invidious|adjective|in-VID-ee-us|likely to cause resentment
+valor|noun|VAL-er|great courage in danger
+chagrin|noun|shuh-GRIN|embarrassment at having failed
+unconscionable|adjective|un-KON-shuh-nuh-bul|shockingly wrong or unfair
+scathing|adjective|SKAY-thing|severely critical
+wistful|adjective|WIST-ful|full of quiet, slightly sad longing
+quell|verb|KWEL|to put an end to; to calm
+enervate|verb|EN-er-vayt|to drain of energy
+svelte|adjective|SVELT|slender and elegant
+ecstatic|adjective|ek-STAT-ik|overwhelmingly happy
+innate|adjective|ih-NAYT|present from birth
+sonorous|adjective|SON-er-us|deep, rich and full in sound
+perfunctory|adjective|per-FUNGK-tuh-ree|done with little care or interest
+intimate|verb|IN-tih-mayt|to hint or suggest
+ostensible|adjective|uh-STEN-suh-bul|apparent, but perhaps not true
+bereft|adjective|bih-REFT|deprived of or lacking something
+callow|adjective|KAL-oh|young and inexperienced
+waft|verb|WAHFT|to drift gently through the air
+brevity|noun|BREV-ih-tee|concise use of words; shortness
+elegy|noun|EL-ih-jee|a mournful poem or song
+inimical|adjective|ih-NIM-ih-kul|harmful or unfriendly
+surreal|adjective|suh-REE-ul|strange and dreamlike
+intrepid|adjective|in-TREP-id|fearless and adventurous
+supplant|verb|suh-PLANT|to replace
+insidious|adjective|in-SID-ee-us|harmful in a slow, subtle way
+paragon|noun|PAIR-uh-gon|a perfect example of a quality
+vindicate|verb|VIN-dih-kayt|to clear of blame; to prove right
+phalanx|noun|FAY-langks|a tightly packed group
+insolent|adjective|IN-suh-lent|rudely disrespectful
+nebulous|adjective|NEB-yuh-lus|vague, hazy or unclear
+lackadaisical|adjective|lak-uh-DAY-zih-kul|lazy and lacking enthusiasm
+ebb|verb|EB|to recede or gradually lessen
+nomenclature|noun|NOH-men-klay-cher|a system of names
+moribund|adjective|MOR-ih-bund|near death; in terminal decline
+encomium|noun|en-KOH-mee-um|a formal expression of high praise
+tribulation|noun|trib-yuh-LAY-shun|great trouble or suffering
+impalpable|adjective|im-PAL-puh-bul|unable to be felt or easily grasped
+evanescent|adjective|ev-uh-NES-ent|quickly fading from sight or memory
+gestalt|noun|guh-SHTAHLT|a whole greater than its parts
+verdant|adjective|VUR-dent|green with grass and plants
+maudlin|adjective|MAWD-lin|tearfully sentimental
+ineffable|adjective|in-EF-uh-bul|too great to be put into words
+plaudit|noun|PLAW-dit|an expression of praise
+draconian|adjective|druh-KOH-nee-un|excessively harsh, as a law
+stigma|noun|STIG-muh|a mark of disgrace
+decadent|adjective|DEK-uh-dent|luxuriously self-indulgent
+culpable|adjective|KUL-puh-bul|deserving blame
+prepossessing|adjective|pree-puh-ZES-ing|attractive in appearance
+sagacious|adjective|suh-GAY-shus|wise, with keen judgment
+purview|noun|PUR-vyoo|the range of one's authority
+idyllic|adjective|eye-DIL-ik|picture-perfect and peaceful
+pillory|verb|PIL-uh-ree|to ridicule publicly
+rife|adjective|RYFE|widespread, usually of something bad
+taut|adjective|TAWT|stretched tight; tense
+surrogate|noun|SUR-uh-git|a substitute
+impasse|noun|IM-pas|a deadlock with no progress
+sartorial|adjective|sar-TOR-ee-ul|relating to clothes or style
+figment|noun|FIG-ment|something that exists only in the mind
+succor|noun|SUK-er|help in time of need
+impeccable|adjective|im-PEK-uh-bul|faultless
+loquacious|adjective|loh-KWAY-shus|very talkative
+sultry|adjective|SUL-tree|hot and humid; attractively passionate
+languish|verb|LANG-gwish|to grow weak or be neglected
+tractable|adjective|TRAK-tuh-bul|easy to manage
+limerence|noun|LIM-er-ens|intense, all-consuming infatuation
+mundane|adjective|mun-DAYN|ordinary and dull
+levity|noun|LEV-ih-tee|humor in place of seriousness
+splendor|noun|SPLEN-der|magnificent beauty
+pertinacious|adjective|pur-tih-NAY-shus|stubbornly persistent
+aghast|adjective|uh-GAST|filled with horror or shock
+pathos|noun|PAY-thos|a quality that evokes pity
+rectitude|noun|REK-tih-tood|morally correct behavior
+sedentary|adjective|SED-en-tair-ee|involving much sitting
+replete|adjective|rih-PLEET|filled or well supplied
+wan|adjective|WON|pale and tired-looking
+verbatim|adverb|ver-BAY-tim|in exactly the same words
+epitome|noun|ih-PIT-uh-mee|a perfect example of something
+incredulous|adjective|in-KREJ-uh-lus|unwilling or unable to believe
+purloin|verb|per-LOYN|to steal
+lofty|adjective|LAWF-tee|noble; towering in height
+nascent|adjective|NAY-sent|just beginning to develop
+pungent|adjective|PUN-jent|having a sharp, strong smell or taste
+guise|noun|GYZE|an outward appearance that hides the truth
+indomitable|adjective|in-DOM-ih-tuh-bul|impossible to defeat
+gamut|noun|GAM-ut|the complete range of something
+celerity|noun|suh-LAIR-ih-tee|swiftness of movement
+amenity|noun|uh-MEN-ih-tee|a useful or pleasant feature
+solipsism|noun|SOL-ip-siz-um|the view that only the self is real
+indigenous|adjective|in-DIJ-uh-nus|native to a place
+supplicate|verb|SUP-lih-kayt|to beg humbly
+invective|noun|in-VEK-tiv|harsh, abusive language
+remorse|noun|rih-MORS|deep regret for a wrong
+seminal|adjective|SEM-ih-nul|strongly influencing what follows
+judicious|adjective|joo-DISH-us|showing good judgment
+inculcate|verb|in-KUL-kayt|to instill by constant repetition
+heyday|noun|HAY-day|the period of greatest success
+tutelage|noun|TOO-tuh-lij|guidance or instruction
+insular|adjective|IN-suh-ler|isolated and narrow-minded
+matriculate|verb|muh-TRIK-yuh-layt|to enroll at a university
+tantamount|adjective|TAN-tuh-mownt|equal in effect or meaning
+relentless|adjective|rih-LENT-lis|never stopping or weakening
+odious|adjective|OH-dee-us|extremely unpleasant
+bequeath|verb|bih-KWEETH|to pass on or leave by will
+glacial|adjective|GLAY-shul|extremely slow or cold
+uncanny|adjective|un-KAN-ee|strange in an unsettling way
+raucous|adjective|RAW-kus|harshly loud and rowdy
+philistine|noun|FIL-ih-steen|a person indifferent to culture
+deplete|verb|dih-PLEET|to use up
+capricious|adjective|kuh-PRISH-us|changing suddenly and unpredictably
+flagrant|adjective|FLAY-grunt|obviously and shamelessly wrong
+saunter|verb|SAWN-ter|to walk in a slow, relaxed way
+aloof|adjective|uh-LOOF|cool and distant in manner
+meticulous|adjective|muh-TIK-yuh-lus|extremely careful and precise
+limpid|adjective|LIM-pid|perfectly clear
+callous|adjective|KAL-us|insensitive to others' suffering
+opaque|adjective|oh-PAYK|not see-through; hard to understand
+tenacious|adjective|tuh-NAY-shus|holding on firmly; refusing to give up
+jaded|adjective|JAY-did|tired and bored from having too much
+specious|adjective|SPEE-shus|seeming right but actually wrong
+boundless|adjective|BOWND-lis|without limits
+attenuate|verb|uh-TEN-yoo-ayt|to weaken or make thinner
+hermetic|adjective|her-MET-ik|airtight; sealed off
+entourage|noun|on-too-RAHZH|a group attending an important person
+renaissance|noun|REN-uh-sahns|a revival of interest or activity
+paroxysm|noun|PAIR-uk-siz-um|a sudden outburst
+garrulous|adjective|GAIR-uh-lus|talking a lot, often about little
+obtuse|adjective|ub-TOOS|slow to understand
+contentious|adjective|kun-TEN-shus|likely to cause argument
+ephemeral|adjective|ih-FEM-er-ul|lasting only a very short time
+archetype|noun|AR-kih-type|the original model or typical example
+retrospect|noun|RET-ruh-spekt|a look back at the past
+balustrade|noun|BAL-uh-strayd|a railing with ornamental supports
+progenitor|noun|proh-JEN-ih-ter|an ancestor or originator
+ostracize|verb|OS-truh-syze|to exclude from a group
+quotidian|adjective|kwoh-TID-ee-un|ordinary; happening every day
+proliferate|verb|pruh-LIF-uh-rayt|to increase rapidly in number
+conduit|noun|KON-doo-it|a channel for passing things along
+exorbitant|adjective|ig-ZOR-bih-tunt|unreasonably high, as a price
+connoisseur|noun|kon-uh-SUR|an expert judge of taste
+rigorous|adjective|RIG-er-us|extremely thorough and careful
+calamity|noun|kuh-LAM-ih-tee|a disastrous event
+perennial|adjective|puh-REN-ee-ul|lasting or recurring year after year
+curmudgeon|noun|ker-MUJ-un|a grumpy, ill-tempered person
+annals|noun|AN-ulz|historical records, year by year
+candid|adjective|KAN-did|frank and honest
+arid|adjective|AIR-id|extremely dry; lacking interest
+eclectic|adjective|ih-KLEK-tik|drawn from a wide range of sources
+torpid|adjective|TOR-pid|inactive and sluggish
+sequester|verb|sih-KWES-ter|to isolate or hide away
+imperturbable|adjective|im-per-TUR-buh-bul|unable to be upset or excited
+blithe|adjective|BLYTHE|cheerfully unconcerned
+upbraid|verb|up-BRAYD|to scold severely
+cavalier|adjective|kav-uh-LEER|offhand about important matters
+idolatry|noun|eye-DOL-uh-tree|extreme admiration or worship
+palliative|adjective|PAL-ee-uh-tiv|easing symptoms without curing
+mettle|noun|MET-ul|spirit and determination
+stymie|verb|STY-mee|to prevent the progress of
+rectify|verb|REK-tih-fy|to put right
+hubris|noun|HYOO-bris|excessive pride or self-confidence
+rapport|noun|ra-POR|a close, understanding relationship
+untenable|adjective|un-TEN-uh-bul|impossible to defend
+reprobate|noun|REP-ruh-bayt|an unprincipled person
+dispassionate|adjective|dis-PASH-uh-nit|not swayed by emotion; impartial
+burgeon|verb|BUR-jun|to grow or develop rapidly
+mirth|noun|MURTH|amusement and laughter
+innocuous|adjective|ih-NOK-yoo-us|not harmful or offensive
+germane|adjective|jer-MAYN|relevant to the subject
+opulent|adjective|OP-yuh-lent|rich, luxurious and lavish
+mellifluous|adjective|muh-LIF-loo-us|smooth and sweet to the ear
+adjunct|noun|AJ-unkt|something supplementary, not essential
+maelstrom|noun|MAYL-strum|a powerful whirlpool; violent turmoil
+sentient|adjective|SEN-shent|able to perceive or feel
+unprecedented|adjective|un-PRES-ih-den-tid|never having happened before
+provenance|noun|PROV-uh-nens|the origin or history of something
+voluble|adjective|VOL-yuh-bul|talking fluently and at length
+grandiloquent|adjective|gran-DIL-uh-kwent|using lofty, pompous language
+sacrosanct|adjective|SAK-roh-sangkt|too important to be interfered with
+incendiary|adjective|in-SEN-dee-air-ee|designed to cause fire or conflict
+misgiving|noun|mis-GIV-ing|a feeling of doubt or worry
+lustrous|adjective|LUS-trus|having a soft shine
+atavistic|adjective|at-uh-VIS-tik|reverting to something ancestral
+copious|adjective|KOH-pee-us|abundant in quantity
+bemused|adjective|bih-MYOOZD|puzzled or confused
+axiom|noun|AK-see-um|a statement accepted as true
+vagary|noun|VAY-guh-ree|an unpredictable change
+collusion|noun|kuh-LOO-zhun|secret cooperation to deceive
+profligate|adjective|PROF-lih-git|recklessly wasteful
+rotund|adjective|roh-TUND|round or plump
+moot|adjective|MOOT|open to debate; no longer relevant
+lyrical|adjective|LEER-ih-kul|expressing emotion beautifully
+exonerate|verb|ig-ZON-uh-rayt|to officially clear of blame
+heterogeneous|adjective|het-er-uh-JEE-nee-us|made up of diverse parts
+engender|verb|en-JEN-der|to give rise to
+dispel|verb|dih-SPEL|to make a doubt or feeling disappear
+haughty|adjective|HAW-tee|arrogantly superior
+lissome|adjective|LIS-um|slim, supple and graceful
+hiatus|noun|hy-AY-tus|a pause or break
+impetus|noun|IM-pih-tus|the force that gets something moving
+visceral|adjective|VIS-er-ul|felt deeply; instinctive
+prodigious|adjective|pruh-DIJ-us|remarkably great in size or extent
+soporific|adjective|sop-uh-RIF-ik|causing sleep
+elicit|verb|ih-LIS-it|to draw out a response
+ascetic|adjective|uh-SET-ik|living simply, without luxuries
+epoch|noun|EP-uk|a distinctive period of time
+unassailable|adjective|un-uh-SAY-luh-bul|impossible to attack or doubt
+explicate|verb|EK-splih-kayt|to analyze and explain in detail
+ingenuous|adjective|in-JEN-yoo-us|innocent and trusting
+enunciate|verb|ih-NUN-see-ayt|to pronounce clearly
+tyro|noun|TY-roh|a beginner
+penumbra|noun|peh-NUM-bruh|the soft, partial shadow around a darker one
+brandish|verb|BRAN-dish|to wave something as a threat or display
+precursor|noun|prih-KUR-ser|something that comes before
+insouciant|adjective|in-SOO-see-unt|relaxed and free of worry
+resolute|adjective|REZ-uh-loot|firmly determined
+cosmopolitan|adjective|koz-muh-POL-ih-tun|at ease with many cultures
+apropos|adjective|ap-ruh-POH|fitting for the situation
+canonical|adjective|kuh-NON-ih-kul|accepted as authoritative
+ignominy|noun|IG-nuh-min-ee|public shame or disgrace
+enshrine|verb|en-SHRYNE|to preserve as cherished
+unimpeachable|adjective|un-im-PEE-chuh-bul|beyond doubt or criticism
+chary|adjective|CHAIR-ee|cautious and wary
+renege|verb|rih-NEG|to go back on a promise
+intrinsic|adjective|in-TRIN-zik|belonging naturally; essential
+portent|noun|POR-tent|a sign of what is to come
+frugal|adjective|FROO-gul|careful with money
+soliloquy|noun|suh-LIL-uh-kwee|a speech to oneself
+despondent|adjective|dih-SPON-dent|in low spirits from loss of hope
+verbose|adjective|ver-BOHS|using more words than needed
+bravado|noun|bruh-VAH-doh|a bold show of confidence, often an act
+esprit|noun|eh-SPREE|liveliness and wit
+temerity|noun|tuh-MAIR-ih-tee|reckless boldness
+banal|adjective|buh-NAL|so ordinary that it is boring
+elude|verb|ih-LOOD|to escape or avoid skillfully
+jubilant|adjective|JOO-bih-lunt|joyful and triumphant
+tepid|adjective|TEP-id|lukewarm; unenthusiastic
+exacting|adjective|ig-ZAK-ting|making great demands on skill or care
+macabre|adjective|muh-KAHB|disturbing for its focus on death
+vacuous|adjective|VAK-yoo-us|showing a lack of thought
+liminal|adjective|LIM-ih-nul|in between; on a threshold
+negligible|adjective|NEG-lih-juh-bul|too small to matter
+proscribe|verb|proh-SKRYBE|to forbid
+euphemism|noun|YOO-fuh-miz-um|a mild word used for a harsh one
+aegis|noun|EE-jis|protection or sponsorship
+dogged|adjective|DAW-gid|stubbornly persistent
+apex|noun|AY-peks|the highest or culminating point
+ersatz|adjective|AIR-zahts|an inferior imitation
+approbation|noun|ap-ruh-BAY-shun|approval or praise
+fortitude|noun|FOR-tih-tood|courage through pain or difficulty
+exasperate|verb|ig-ZAS-puh-rayt|to irritate intensely
+propitiate|verb|pruh-PISH-ee-ayt|to win back someone's favor
+martinet|noun|mar-tih-NET|a very strict disciplinarian
+vitiate|verb|VISH-ee-ayt|to spoil or weaken
+abrogate|verb|AB-ruh-gayt|to officially cancel or do away with
+extraneous|adjective|ik-STRAY-nee-us|not relevant or essential
+arbiter|noun|AR-bih-ter|one with the power to judge or settle
+heinous|adjective|HAY-nus|utterly wicked
+penchant|noun|PEN-chunt|a strong liking or tendency
+circumvent|verb|sur-kum-VENT|to find a way around
+plebeian|adjective|plih-BEE-un|common or unrefined
+lethargic|adjective|luh-THAR-jik|sluggish and without energy
+equivocate|verb|ih-KWIV-uh-kayt|to speak vaguely to avoid commitment
+malcontent|noun|MAL-kun-tent|a dissatisfied, rebellious person
+cabal|noun|kuh-BAHL|a small group of secret plotters
+execrable|adjective|EK-sih-kruh-bul|extremely bad or unpleasant
+cupidity|noun|kyoo-PID-ih-tee|greed for money or possessions
+exhilarate|verb|ig-ZIL-uh-rayt|to make very happy and lively
+cacophony|noun|kuh-KOF-uh-nee|a harsh, jarring mix of sounds
+euphoria|noun|yoo-FOR-ee-uh|intense happiness
+aphorism|noun|AF-uh-riz-um|a short, witty statement of truth
+eccentric|adjective|ek-SEN-trik|unconventional and slightly strange
+avant-garde|adjective|ah-vahn-GARD|new, experimental and ahead of its time
+belie|verb|bih-LY|to give a false impression of
+adjudicate|verb|uh-JOO-dih-kayt|to make a formal judgment on a dispute
+placid|adjective|PLAS-id|calm and peaceful
+florid|adjective|FLOR-id|elaborately ornate; flushed
+poignant|adjective|POYN-yent|evoking deep sadness or feeling
+homage|noun|HOM-ij|respect shown publicly
+invincible|adjective|in-VIN-suh-bul|too powerful to be defeated
+obfuscate|verb|OB-fuh-skayt|to make something confusing or unclear
+strident|adjective|STRY-dent|loud and harsh
+nomadic|adjective|noh-MAD-ik|moving without a fixed home
+illustrious|adjective|ih-LUS-tree-us|famous and greatly admired
+catalyst|noun|KAT-uh-list|something that sparks change
+profuse|adjective|pruh-FYOOS|poured out in great amounts
+arduous|adjective|AR-joo-us|requiring great effort
+supersede|verb|soo-per-SEED|to take the place of
+incontrovertible|adjective|in-kon-truh-VUR-tuh-bul|impossible to dispute
+denigrate|verb|DEN-ih-grayt|to criticize unfairly; to belittle
+maladroit|adjective|mal-uh-DROYT|clumsy or bungling
+imbue|verb|im-BYOO|to fill with a feeling or quality
+laudable|adjective|LAW-duh-bul|deserving praise
+superficial|adjective|soo-per-FISH-ul|existing only on the surface
+mendacious|adjective|men-DAY-shus|not telling the truth
+skeptical|adjective|SKEP-tih-kul|not easily convinced
+doleful|adjective|DOHL-ful|mournful
+conflagration|noun|kon-fluh-GRAY-shun|a large, destructive fire
+pariah|noun|puh-RY-uh|an outcast
+succumb|verb|suh-KUM|to give in to pressure
+whet|verb|WET|to sharpen, as an appetite
+dither|verb|DITH-er|to be indecisive
+occlude|verb|uh-KLOOD|to block or close off
+captivate|verb|KAP-tih-vayt|to attract and hold attention
+envisage|verb|en-VIZ-ij|to imagine as a future possibility
+cerebral|adjective|suh-REE-brul|intellectual rather than emotional
+ingenious|adjective|in-JEEN-yus|cleverly inventive
+colloquial|adjective|kuh-LOH-kwee-ul|used in informal conversation
+bona fide|adjective|BOH-nuh-fyde|genuine; made in good faith
+fractious|adjective|FRAK-shus|irritable and hard to control
+relinquish|verb|rih-LING-kwish|to give up willingly
+ungainly|adjective|un-GAYN-lee|awkward and clumsy
+maxim|noun|MAK-sim|a short statement of a general truth
+reiterate|verb|ree-IT-uh-rayt|to say again for emphasis
+wizened|adjective|WIZ-end|wrinkled with age
+glower|verb|GLOW-er|to stare angrily
+mitigate|verb|MIT-ih-gayt|to make less severe
+sullen|adjective|SUL-en|silently bad-tempered
+bombastic|adjective|bom-BAS-tik|pompous, with inflated language
+luxuriant|adjective|lug-ZHOOR-ee-ent|rich and abundant in growth
+tawdry|adjective|TAW-dree|showy but cheap
+multifarious|adjective|mul-tih-FAIR-ee-us|having great variety
+desultory|adjective|DES-ul-tor-ee|lacking a plan or enthusiasm
+regale|verb|rih-GAYL|to entertain with stories
+precarious|adjective|prih-KAIR-ee-us|dangerously uncertain or unstable
+tenuous|adjective|TEN-yoo-us|very weak or slight
+quorum|noun|KWOR-um|the minimum number needed for a vote
+revel|verb|REV-ul|to take great pleasure
+primordial|adjective|pry-MOR-dee-ul|existing from the beginning of time
+quagmire|noun|KWAG-myre|a difficult, tangled situation
+piety|noun|PY-ih-tee|devout reverence
+vicarious|adjective|vy-KAIR-ee-us|experienced through another person
+revere|verb|rih-VEER|to feel deep respect for
+unequivocal|adjective|un-ih-KWIV-uh-kul|leaving no doubt
+phantasmagoria|noun|fan-taz-muh-GOR-ee-uh|a dreamlike series of images
+haven|noun|HAY-ven|a place of safety
+mollify|verb|MOL-ih-fy|to soothe or calm anger
+adage|noun|AD-ij|a traditional saying that holds a truth
+remiss|adjective|rih-MIS|careless about a duty
+narcissism|noun|NAR-sih-siz-um|excessive self-admiration
+wane|verb|WAYN|to gradually decrease
+assuage|verb|uh-SWAYJ|to ease an unpleasant feeling
+hiraeth|noun|HEER-eyeth|deep longing for a home that may be gone
+exquisite|adjective|ek-SKWIZ-it|extremely beautiful and delicate
+deign|verb|DAYN|to do something one thinks beneath one
+unwieldy|adjective|un-WEEL-dee|hard to move or manage
+abnegate|verb|AB-nih-gayt|to give up or deny oneself something
+risible|adjective|RIZ-uh-bul|laughable
+avid|adjective|AV-id|keenly eager or enthusiastic
+quaint|adjective|KWAYNT|charmingly old-fashioned
+prescient|adjective|PRESH-ent|knowing things before they happen
+squalid|adjective|SKWOL-id|dirty and unpleasant
+unscrupulous|adjective|un-SKROO-pyuh-lus|without moral principles
+vindictive|adjective|vin-DIK-tiv|having a strong desire for revenge
+quandary|noun|KWON-duh-ree|a state of uncertainty over a choice
+blasé|adjective|blah-ZAY|unimpressed through overfamiliarity
+opprobrium|noun|uh-PROH-bree-um|harsh public criticism
+cavernous|adjective|KAV-er-nus|vast and hollow, like a cave
+wry|adjective|RY|dryly humorous
+clairvoyant|adjective|klair-VOY-ent|able to see beyond ordinary perception
+misanthrope|noun|MIS-un-throhp|one who dislikes humankind
+cynosure|noun|SY-nuh-shoor|the center of attention or admiration
+nonchalant|adjective|non-shuh-LONT|casually calm and unconcerned
+cornucopia|noun|kor-nuh-KOH-pee-uh|an abundant supply
+pithy|adjective|PITH-ee|brief and full of meaning
+coalesce|verb|koh-uh-LES|to come together as a whole
+precipice|noun|PRES-ih-pis|a steep cliff; the edge of danger
+cadence|noun|KAY-dens|a rhythmic flow of sounds
+pretense|noun|PREE-tens|a false show
+magnum opus|noun|MAG-num-OH-pus|an artist's greatest work
+persnickety|adjective|per-SNIK-ih-tee|fussy about small details
+noisome|adjective|NOY-sum|having a very unpleasant smell
+plight|noun|PLYTE|a difficult situation
+incessant|adjective|in-SES-ent|continuing without pause
+transient|adjective|TRAN-zee-ent|lasting only a short time
+venial|adjective|VEE-nee-ul|minor and forgivable
+surfeit|noun|SUR-fit|an excessive amount
+prosaic|adjective|proh-ZAY-ik|dull and unpoetic
+errant|adjective|AIR-ent|straying from the proper course
+hedonist|noun|HEE-duh-nist|a person who lives for pleasure
+volition|noun|vuh-LISH-un|the power of choosing freely
+perplex|verb|per-PLEKS|to puzzle completely
+filial|adjective|FIL-ee-ul|relating to a son or daughter
+discursive|adjective|dih-SKUR-siv|moving from topic to topic
+entreat|verb|en-TREET|to ask earnestly
+sapient|adjective|SAY-pee-ent|having great wisdom
+disconsolate|adjective|dis-KON-suh-lit|unhappy beyond comfort
+retinue|noun|RET-ih-noo|a group of attendants
+demeanor|noun|dih-MEE-ner|outward behavior or bearing
+catharsis|noun|kuh-THAR-sis|release of strong emotion
+predilection|noun|pred-ih-LEK-shun|a special liking
+auspicious|adjective|aw-SPISH-us|suggesting future success
+crepuscular|adjective|krih-PUS-kyuh-ler|relating to twilight
+equanimity|noun|ek-wuh-NIM-ih-tee|calmness, even in a difficult situation
+cajole|verb|kuh-JOHL|to coax with flattery
+provocative|adjective|pruh-VOK-uh-tiv|meant to stir up a reaction
+commiserate|verb|kuh-MIZ-uh-rayt|to share in someone's sorrow
+prowess|noun|PROW-is|exceptional skill or bravery
+tryst|noun|TRIST|a private meeting between lovers
+sordid|adjective|SOR-did|morally dirty and distasteful
+chicanery|noun|shih-KAY-nuh-ree|trickery used to get one's way
+utopia|noun|yoo-TOH-pee-uh|an imagined perfect society
+stalwart|adjective|STAWL-wert|loyal, reliable and hard-working
+tacit|adjective|TAS-it|understood without being said
+bulwark|noun|BUL-werk|a strong defense or protection
+convivial|adjective|kun-VIV-ee-ul|festive and sociable
+rhapsodize|verb|RAP-suh-dyze|to speak with great enthusiasm
+compunction|noun|kum-PUNGK-shun|a feeling of guilt or regret
+temperance|noun|TEM-per-ens|moderation and self-restraint
+obeisance|noun|oh-BAY-sens|a gesture of deep respect
+kitsch|noun|KICH|art that is tacky but amusing
+apparition|noun|ap-uh-RISH-un|a ghostly figure
+hone|verb|HOHN|to sharpen or refine over time
+voracious|adjective|vuh-RAY-shus|wanting or devouring great amounts
+crestfallen|adjective|KREST-faw-len|dejected and disappointed
+overture|noun|OH-ver-cher|an opening offer or piece of music
+deride|verb|dih-RYDE|to mock with contempt
+jargon|noun|JAR-gun|specialized language of a field
+blandishment|noun|BLAN-dish-ment|flattery meant to coax
+apocryphal|adjective|uh-POK-ruh-ful|widely told but probably untrue
+impede|verb|im-PEED|to slow or block progress
+painstaking|adjective|PAYN-stay-king|done with great care
+lucid|adjective|LOO-sid|clear and easy to understand; thinking clearly
+paltry|adjective|PAWL-tree|small and worthless
+diatribe|noun|DY-uh-trybe|a bitter verbal attack
+illusory|adjective|ih-LOO-suh-ree|based on illusion; not real
+denouement|noun|day-noo-MAHN|the final resolution of a story
+ominous|adjective|OM-ih-nus|suggesting something bad is coming
+savant|noun|suh-VAHNT|a person of great learning
+divergent|adjective|dih-VUR-jent|moving apart; differing
+sojourn|noun|SOH-jurn|a temporary stay
+antediluvian|adjective|an-tee-dih-LOO-vee-un|ridiculously old or outdated
+infamy|noun|IN-fuh-mee|fame for something bad
+motley|adjective|MOT-lee|made up of varied, mismatched things
+importune|verb|im-por-TOON|to pester with persistent requests
+deluge|noun|DEL-yooj|a severe flood; an overwhelming amount
+imperative|adjective|im-PAIR-uh-tiv|vitally important
+eradicate|verb|ih-RAD-ih-kayt|to destroy completely
+opine|verb|oh-PYNE|to state as an opinion
+extrapolate|verb|ik-STRAP-uh-layt|to infer from known facts
+vivacious|adjective|vih-VAY-shus|lively and full of spirit
+solace|noun|SOL-is|comfort in a time of sadness
+pedestrian|adjective|puh-DES-tree-un|dull and unimaginative
+seclusion|noun|sih-KLOO-zhun|the state of being private and alone
+polarize|verb|POH-luh-ryze|to divide into opposing groups
+derivative|adjective|dih-RIV-uh-tiv|copied from another source; unoriginal
+subjugate|verb|SUB-juh-gayt|to bring under control
+dubious|adjective|DOO-bee-us|doubtful or suspect
+emanate|verb|EM-uh-nayt|to flow out from a source
+demure|adjective|dih-MYOOR|reserved and modest
+scrutinize|verb|SKROO-tih-nyze|to examine closely
+hinterland|noun|HIN-ter-land|a remote area away from cities
+pertinent|adjective|PUR-tih-nent|relevant to the matter
+dogmatic|adjective|dawg-MAT-ik|asserting opinions as undeniable fact
+preternatural|adjective|pree-ter-NACH-er-ul|beyond what is natural
+inclement|adjective|in-KLEM-ent|unpleasantly cold or stormy
+propensity|noun|pruh-PEN-sih-tee|a natural inclination
+contemplative|adjective|kun-TEM-pluh-tiv|deeply and quietly thoughtful
+ingrate|noun|IN-grayt|an ungrateful person
+polemic|noun|puh-LEM-ik|a strong verbal or written attack
+eschew|verb|es-CHOO|to deliberately avoid
+archaic|adjective|ar-KAY-ik|very old or old-fashioned
+foment|verb|foh-MENT|to stir up trouble
+serpentine|adjective|SUR-pen-teen|winding like a snake
+elucidate|verb|ih-LOO-sih-dayt|to make clear; to explain
+propitious|adjective|pruh-PISH-us|favorable; likely to succeed
+chimerical|adjective|ky-MAIR-ih-kul|wildly fanciful or imaginary
+urbane|adjective|ur-BAYN|courteous, polished and refined
+preen|verb|PREEN|to groom oneself with care
+didactic|adjective|dy-DAK-tik|intended to teach
+fastidious|adjective|fa-STID-ee-us|very careful about detail and neatness
+pliable|adjective|PLY-uh-bul|easily bent or influenced
+condone|verb|kun-DOHN|to accept behavior seen as wrong
+paean|noun|PEE-un|a song or expression of praise
+euphonious|adjective|yoo-FOH-nee-us|pleasing to the ear
+impassive|adjective|im-PAS-iv|showing no emotion
+stentorian|adjective|sten-TOR-ee-un|very loud and powerful, as a voice
+vertiginous|adjective|ver-TIJ-ih-nus|causing dizziness from height
+apoplectic|adjective|ap-uh-PLEK-tik|overcome with anger
+genial|adjective|JEE-nee-ul|warmly friendly and cheerful
+pandemonium|noun|pan-duh-MOH-nee-um|wild uproar and chaos
+obstreperous|adjective|ub-STREP-er-us|noisy and hard to control
+palatial|adjective|puh-LAY-shul|large and splendid, like a palace
+benediction|noun|ben-ih-DIK-shun|a blessing
+parlance|noun|PAR-lens|a particular way of speaking
+bonhomie|noun|bon-uh-MEE|cheerful friendliness
+oration|noun|or-AY-shun|a formal speech
+infallible|adjective|in-FAL-uh-bul|never wrong
+salvo|noun|SAL-voh|a sudden, vigorous series of acts
+impetuous|adjective|im-PECH-oo-us|acting quickly without thought
+enumerate|verb|ih-NOO-muh-rayt|to list one by one
+circumspect|adjective|SUR-kum-spekt|careful to weigh all risks
+intangible|adjective|in-TAN-juh-bul|unable to be touched
+seethe|verb|SEETHE|to be filled with quiet anger
+dilatory|adjective|DIL-uh-tor-ee|slow to act; causing delay
+allay|verb|uh-LAY|to calm or put to rest
+zephyr|noun|ZEF-er|a soft, gentle breeze
+sedulous|adjective|SEJ-uh-lus|showing dedication and care
+inexorable|adjective|in-EK-ser-uh-bul|impossible to stop
+augment|verb|awg-MENT|to make greater by adding to it
+prodigal|adjective|PROD-ih-gul|wastefully extravagant
+symposium|noun|sim-POH-zee-um|a meeting to discuss a subject
+recalcitrant|adjective|rih-KAL-sih-trunt|stubbornly uncooperative
+petrichor|noun|PET-ry-kor|the earthy smell after rain falls on dry ground
+august|adjective|aw-GUST|respected and impressive
+harbinger|noun|HAR-bin-jer|a sign of what is coming
+salient|adjective|SAY-lee-ent|most noticeable or important
+tumult|noun|TOO-mult|a loud, confused commotion
+bane|noun|BAYN|a cause of great distress
+confluence|noun|KON-floo-ens|a coming together of things
+miscreant|noun|MIS-kree-ent|a person who behaves badly
+diligent|adjective|DIL-ih-jent|careful and hard-working
+aesthete|noun|ES-theet|a person with a refined love of beauty
+defunct|adjective|dih-FUNGKT|no longer existing or working
+acquiesce|verb|ak-wee-ES|to accept reluctantly but without protest
+lambent|adjective|LAM-bent|glowing with a soft light
+staunch|adjective|STAWNCH|firm and loyal
+pallid|adjective|PAL-id|pale or lacking vitality
+autodidact|noun|aw-toh-DY-dakt|a self-taught person
+ken|noun|KEN|range of knowledge or understanding
+lackluster|adjective|LAK-lus-ter|dull and uninspired
+juggernaut|noun|JUG-er-nawt|a huge, unstoppable force
+lachrymose|adjective|LAK-rih-mohs|tearful or causing tears
+quip|noun|KWIP|a clever, witty remark
+nihilism|noun|NY-uh-liz-um|the belief that life is meaningless
+kinetic|adjective|kih-NET-ik|relating to motion; full of energy
+seraphic|adjective|sih-RAF-ik|angelic
+plenary|adjective|PLEN-uh-ree|full; attended by all members
+brazen|adjective|BRAY-zun|bold and without shame
+grandiose|adjective|GRAN-dee-ohs|impressive but overly ambitious
+rebuke|verb|rih-BYOOK|to criticize sharply
+scion|noun|SY-un|a descendant of a notable family
+iniquity|noun|ih-NIK-wih-tee|gross injustice or wickedness
+privation|noun|pry-VAY-shun|lack of life's basic comforts
+verve|noun|VURV|energy and enthusiasm
+chastise|verb|chas-TYZE|to reprimand severely
+zenith|noun|ZEE-nith|the highest point of something
+facet|noun|FAS-it|one side or aspect of something
+ethereal|adjective|ih-THEER-ee-ul|delicate and otherworldly
+cursory|adjective|KUR-suh-ree|hasty and not thorough
+resonant|adjective|REZ-uh-nent|deep, clear and echoing
+panorama|noun|pan-uh-RAM-uh|a wide, unbroken view
+gambit|noun|GAM-bit|a calculated opening move that risks something
+effluent|noun|EF-loo-ent|liquid waste flowing out
+synthesis|noun|SIN-thuh-sis|a combination of ideas into a whole
+efficacious|adjective|ef-ih-KAY-shus|successful in producing a result
+crass|adjective|KRAS|coarse and lacking sensitivity
+apathy|noun|AP-uh-thee|lack of interest or concern
+cloying|adjective|KLOY-ing|sickeningly sweet or sentimental
+edify|verb|ED-ih-fy|to instruct or improve the mind
+intuitive|adjective|in-TOO-ih-tiv|understood by instinct
+luminary|noun|LOO-mih-nair-ee|a person who inspires others
+incumbent|adjective|in-KUM-bent|necessary as a duty
+extol|verb|ik-STOHL|to praise enthusiastically
+pugnacious|adjective|pug-NAY-shus|eager to argue or fight
+memento|noun|muh-MEN-toh|an object kept as a reminder
+capitulate|verb|kuh-PICH-uh-layt|to give in; to surrender
+extemporaneous|adjective|ik-stem-puh-RAY-nee-us|done without preparation
+puerile|adjective|PYOOR-ul|childishly silly
+lampoon|verb|lam-POON|to mock publicly with satire
+unmitigated|adjective|un-MIT-ih-gay-tid|absolute; not lessened
+consternation|noun|kon-ster-NAY-shun|alarmed dismay
+anthology|noun|an-THOL-uh-jee|a published collection of writings
+vainglorious|adjective|vayn-GLOR-ee-us|excessively proud and boastful
+jocund|adjective|JOK-und|cheerful and lighthearted
+laborious|adjective|luh-BOR-ee-us|requiring long, hard work
+enigma|noun|ih-NIG-muh|a person or thing that is mysterious
+byzantine|adjective|BIZ-un-teen|excessively complicated
+feasible|adjective|FEE-zuh-bul|possible to do easily
+dissonance|noun|DIS-uh-nens|a lack of harmony or agreement
+abstruse|adjective|ab-STROOS|difficult to understand; obscure
+pellucid|adjective|puh-LOO-sid|transparently clear
+berate|verb|bih-RAYT|to scold angrily
+scrupulous|adjective|SKROO-pyuh-lus|very careful to do what is right
+contiguous|adjective|kun-TIG-yoo-us|sharing a border; touching
+incisive|adjective|in-SY-siv|clear, sharp and direct
+noxious|adjective|NOK-shus|harmful or poisonous
+juxtapose|verb|JUK-stuh-pohz|to place side by side for contrast
+impervious|adjective|im-PUR-vee-us|unable to be affected
+throes|noun|THROHZ|intense struggle or pain
+irksome|adjective|URK-sum|annoying
+fallible|adjective|FAL-uh-bul|capable of making mistakes
+mordant|adjective|MOR-dent|having a sharp, critical wit
+remonstrate|verb|rih-MON-strayt|to protest strongly
+superfluous|adjective|soo-PUR-floo-us|more than is needed
+garish|adjective|GAIR-ish|too bright and showy
+accretion|noun|uh-KREE-shun|gradual growth by adding layers
+tenable|adjective|TEN-uh-bul|able to be defended
+admonish|verb|ad-MON-ish|to warn or scold firmly
+oracular|adjective|or-AK-yuh-ler|wise but mysterious, like a prophecy
+exculpate|verb|EK-skul-payt|to clear of blame
+artifice|noun|AR-tih-fis|clever trickery
+nexus|noun|NEK-sus|a connection or central link
+affinity|noun|uh-FIN-ih-tee|a natural liking or connection
+rendezvous|noun|RON-day-voo|a planned meeting
+peremptory|adjective|puh-REMP-tuh-ree|commanding immediate obedience
+rhetoric|noun|RET-er-ik|the art of persuasive language
+impromptu|adjective|im-PROMP-too|done without planning
+gesticulate|verb|jes-TIK-yuh-layt|to use gestures while speaking
+immutable|adjective|ih-MYOO-tuh-bul|unchanging
+refulgent|adjective|rih-FUL-jent|shining very brightly
+querulous|adjective|KWAIR-uh-lus|complaining in a whiny way
+anathema|noun|uh-NATH-uh-muh|something intensely disliked
+thrall|noun|THRAWL|the state of being in another's power
+benevolent|adjective|buh-NEV-uh-lent|kind and well-meaning
+malaise|noun|muh-LAYZ|a vague feeling of unease
+parsimonious|adjective|par-sih-MOH-nee-us|unwilling to spend money
+coda|noun|KOH-duh|a concluding section
+impassioned|adjective|im-PASH-und|filled with strong emotion
+conscientious|adjective|kon-shee-EN-shus|careful to do one's work well
+voluminous|adjective|vuh-LOO-mih-nus|very large or full
+placate|verb|PLAY-kayt|to make less angry
+vernal|adjective|VUR-nul|relating to spring
+amalgam|noun|uh-MAL-gum|a blend of different things
+scintillating|adjective|SIN-tuh-lay-ting|brilliantly clever or sparkling
+fecund|adjective|FEE-kund|highly fertile or productive
+murky|adjective|MUR-kee|dark, unclear and hard to see through
+impecunious|adjective|im-pih-KYOO-nee-us|having little or no money
+penitent|adjective|PEN-ih-tent|feeling sorry for wrongdoing
+formidable|adjective|FOR-mih-duh-bul|inspiring fear or respect by strength
+preclude|verb|prih-KLOOD|to prevent from happening
+regalia|noun|rih-GAYL-yuh|ceremonial clothing and emblems
+antiquated|adjective|AN-tih-kway-tid|old-fashioned or outdated
+emulate|verb|EM-yuh-layt|to imitate in order to match
+culminate|verb|KUL-mih-nayt|to reach a final climax
+enmity|noun|EN-mih-tee|deep hostility
+forlorn|adjective|for-LORN|sad, lonely and abandoned
+indolent|adjective|IN-duh-lent|habitually lazy
+negate|verb|nih-GAYT|to make ineffective
+vilify|verb|VIL-ih-fy|to speak or write about as evil
+obstinate|adjective|OB-stih-nit|stubborn
+gilded|adjective|GIL-did|covered in gold; outwardly rich
+maunder|verb|MAWN-der|to talk or move aimlessly
+presumptuous|adjective|prih-ZUMP-choo-us|too bold or forward
+truncate|verb|TRUNG-kayt|to shorten by cutting off
+peregrination|noun|pair-ih-grih-NAY-shun|a long, wandering journey
+diffident|adjective|DIF-ih-dent|shy from lack of confidence
+sinecure|noun|SY-nih-kyoor|a paid job requiring little work
+accede|verb|ak-SEED|to agree to a demand or request
+ratify|verb|RAT-ih-fy|to formally approve
+acrimony|noun|AK-rih-moh-nee|bitterness or ill feeling
+provincial|adjective|pruh-VIN-shul|unsophisticated or narrow
+assiduous|adjective|uh-SIJ-oo-us|showing great care and persistence
+inscrutable|adjective|in-SKROO-tuh-bul|impossible to interpret
+debunk|verb|dih-BUNGK|to expose as false
+stringent|adjective|STRIN-jent|strict and precise
+vernacular|noun|ver-NAK-yuh-ler|everyday language of a region
+reparation|noun|rep-uh-RAY-shun|the making of amends for a wrong
+austere|adjective|aw-STEER|severely simple or strict
+cumbersome|adjective|KUM-ber-sum|awkward because of size or weight
+turbid|adjective|TUR-bid|cloudy or muddied
+rakish|adjective|RAY-kish|dashing and slightly disreputable
+gainsay|verb|gayn-SAY|to deny or contradict
+recuperate|verb|rih-KOO-puh-rayt|to recover strength
+beseech|verb|bih-SEECH|to ask urgently; to beg
+prolix|adjective|proh-LIKS|using too many words
+charlatan|noun|SHAR-luh-tun|one who fakes knowledge or skill
+magisterial|adjective|maj-ih-STEER-ee-ul|showing great authority
+fervent|adjective|FUR-vent|showing passionate intensity
+calumny|noun|KAL-um-nee|a false statement meant to harm
+quash|verb|KWOSH|to reject or put an end to
+resilient|adjective|rih-ZIL-yent|able to recover quickly from setbacks
+divulge|verb|dih-VULJ|to reveal private information
+zeal|noun|ZEEL|great energy for a cause or goal
+kudos|noun|KOO-dohs|praise for an achievement
+reproach|verb|rih-PROHCH|to express disappointment in
+acolyte|noun|AK-uh-lyte|a devoted follower or assistant
+reminiscent|adjective|rem-ih-NIS-ent|tending to remind one of something
+wary|adjective|WAIR-ee|cautious about possible danger
+sovereign|adjective|SOV-rin|holding supreme power
+doldrums|noun|DOHL-drumz|a state of stagnation or low spirits
+sprightly|adjective|SPRYTE-lee|lively and energetic
+boorish|adjective|BOOR-ish|rude and insensitive
+rebuff|verb|rih-BUF|to reject bluntly
+abysmal|adjective|uh-BIZ-mul|extremely bad; bottomless
+malleable|adjective|MAL-ee-uh-bul|easily shaped or influenced
+punctilious|adjective|pungk-TIL-ee-us|very attentive to correct behavior
+arcane|adjective|ar-KAYN|mysterious; known by few
+embellish|verb|em-BEL-ish|to decorate or add details to
+alchemy|noun|AL-kuh-mee|a seemingly magical transformation
+machination|noun|mak-ih-NAY-shun|a crafty plot or scheme
+apotheosis|noun|uh-poth-ee-OH-sis|the perfect example or highest point
+meritorious|adjective|mair-ih-TOR-ee-us|deserving reward or praise
+umbrage|noun|UM-brij|offense or annoyance, as in "take umbrage"
+disparage|verb|dih-SPAIR-ij|to speak of as worth little
+picayune|adjective|pik-ee-YOON|petty; of little value
+abscond|verb|ab-SKOND|to leave secretly to avoid being caught
+repast|noun|rih-PAST|a meal
+influx|noun|IN-fluks|an arrival in large numbers
+artisan|noun|AR-tih-zun|a skilled craftsperson
+procrastinate|verb|proh-KRAS-tih-nayt|to delay doing something
+altruism|noun|AL-troo-iz-um|selfless concern for others
+vestige|noun|VES-tij|a small trace of something that is gone
+surmise|verb|ser-MYZE|to guess from limited evidence
+kindle|verb|KIN-dul|to light a fire; to arouse
+cloister|verb|KLOY-ster|to seclude from the outside world
+harangue|noun|huh-RANG|a long, aggressive speech
 elation|noun|ih-LAY-shun|great happiness and excitement
 finesse|noun|fih-NES|delicate, impressive skill
-gumption|noun|GUMP-shun|initiative and resourcefulness
-harbinger|noun|HAR-bin-jer|a sign of what is coming
-impetus|noun|IM-pih-tus|the force that gets something moving
-jocular|adjective|JOK-yuh-ler|fond of joking; playful
-kinetic|adjective|kih-NET-ik|relating to motion; full of energy
+concur|verb|kun-KUR|to agree
+disdain|noun|dis-DAYN|the feeling that something is unworthy
+ascribe|verb|uh-SKRYBE|to credit to a cause or source
+glean|verb|GLEEN|to gather bit by bit
+listless|adjective|LIST-lis|lacking energy or enthusiasm
+goad|verb|GOHD|to provoke into action
+onerous|adjective|OH-ner-us|burdensome and difficult
+moxie|noun|MOK-see|nerve, energy and determination
+notoriety|noun|noh-tuh-RY-ih-tee|fame for something bad
+votary|noun|VOH-tuh-ree|a devoted follower
+jingoism|noun|JING-goh-iz-um|aggressive patriotism
+emancipate|verb|ih-MAN-sih-payt|to set free
+ossify|verb|OS-ih-fy|to become rigid or fixed
+litigious|adjective|lih-TIJ-us|quick to file lawsuits
+bemoan|verb|bih-MOHN|to express sorrow or discontent over
+elusive|adjective|ih-LOO-siv|difficult to find, catch or achieve
+reverent|adjective|REV-er-ent|showing deep respect
+garner|verb|GAR-ner|to gather or earn
+erroneous|adjective|ih-ROH-nee-us|wrong or mistaken
+gregarious|adjective|grih-GAIR-ee-us|fond of company; sociable
+coup|noun|KOO|a brilliant and sudden success
+exuberant|adjective|ig-ZOO-ber-ent|full of energy and joy
+preempt|verb|pree-EMPT|to act first to prevent something
+dauntless|adjective|DAWNT-lis|fearless and determined
+affable|adjective|AF-uh-bul|friendly and easy to talk to
+disconcerting|adjective|dis-kun-SUR-ting|unsettling
+fraught|adjective|FRAWT|filled with tension or risk
+tangential|adjective|tan-JEN-shul|only slightly connected
+fidelity|noun|fih-DEL-ih-tee|faithfulness; accuracy
+consummate|adjective|KON-suh-mit|supremely skilled; complete
+pastiche|noun|pa-STEESH|a work that imitates another style
+camaraderie|noun|kah-muh-RAH-duh-ree|friendship and trust within a group
+eponymous|adjective|ih-PON-uh-mus|named after a particular person
+veracity|noun|vuh-RAS-ih-tee|truthfulness; accuracy
+perspicacious|adjective|per-spih-KAY-shus|quick to notice and understand things
+arboreal|adjective|ar-BOR-ee-ul|relating to or living in trees
+ludicrous|adjective|LOO-dih-krus|so foolish it is laughable
+providential|adjective|prov-ih-DEN-shul|lucky, as if by divine help
+raconteur|noun|rak-on-TUR|a person who tells stories well
+nostalgia|noun|nuh-STAL-juh|fond longing for the past
+rapture|noun|RAP-cher|intense pleasure or joy
+promulgate|verb|PROM-ul-gayt|to make widely known
+uxorious|adjective|uk-SOR-ee-us|very devoted to one's wife
+nadir|noun|NAY-deer|the lowest point of something
+melee|noun|MAY-lay|a confused fight or crowd
+superannuated|adjective|soo-per-AN-yoo-ay-tid|too old to be useful
+instigate|verb|IN-stih-gayt|to bring about or provoke
+apprehensive|adjective|ap-rih-HEN-siv|anxious about what may happen
+incarnate|adjective|in-KAR-nit|in human form
+mystique|noun|mih-STEEK|an aura of fascination and mystery
+jettison|verb|JET-ih-sun|to throw away as unneeded
+lilt|noun|LILT|a pleasant rise and fall in a voice or tune
+conundrum|noun|kuh-NUN-drum|a confusing problem or riddle
+usurp|verb|yoo-SURP|to take power wrongfully
+salutary|adjective|SAL-yuh-tair-ee|producing a good effect
+laurels|noun|LOR-ulz|honors for achievement
+sedate|adjective|sih-DAYT|calm and unhurried
+dexterous|adjective|DEK-ster-us|skillful with the hands or mind
+somnolent|adjective|SOM-nuh-lent|sleepy or drowsy
+unfettered|adjective|un-FET-erd|free from restraint
+solitude|noun|SOL-ih-tood|the peaceful state of being alone
+consecrate|verb|KON-sih-krayt|to make or declare sacred
+effusive|adjective|ih-FYOO-siv|unrestrained in expressing feeling
+covet|verb|KUV-it|to desire what belongs to another
+foible|noun|FOY-bul|a minor weakness or quirk
+sumptuous|adjective|SUMP-choo-us|splendid and expensive-looking
+plausible|adjective|PLAW-zuh-bul|seeming reasonable or likely
+jovial|adjective|JOH-vee-ul|good-humored and merry
+indelible|adjective|in-DEL-uh-bul|impossible to remove or forget
+nettle|verb|NET-ul|to irritate or annoy
+peripheral|adjective|puh-RIF-er-ul|on the edge; less important
+olfactory|adjective|ol-FAK-tuh-ree|relating to the sense of smell
+turgid|adjective|TUR-jid|swollen; tediously pompous
+epitaph|noun|EP-ih-taf|words written in memory of the dead
+diurnal|adjective|dy-UR-nul|active during the day
+propinquity|noun|pruh-PING-kwih-tee|closeness in place or kinship
+masquerade|noun|mas-kuh-RAYD|a false show or pretense
+parity|noun|PAIR-ih-tee|equality in status or value
+deplorable|adjective|dih-PLOR-uh-bul|deserving strong condemnation
+panache|noun|puh-NASH|flamboyant style and confidence
+sycophant|noun|SIK-uh-fent|one who flatters for personal gain
+recant|verb|rih-KANT|to withdraw a former statement
+stilted|adjective|STIL-tid|stiff and unnatural
+dichotomy|noun|dy-KOT-uh-mee|a division into two contrasting parts
+sanctuary|noun|SANGK-choo-air-ee|a place of refuge
+ignoble|adjective|ig-NOH-bul|not honorable
+pique|verb|PEEK|to stimulate interest; to irritate
+iridescent|adjective|eer-ih-DES-ent|shimmering with shifting colors
+paucity|noun|PAW-sih-tee|a small or insufficient amount
+indigent|adjective|IN-dih-jent|very poor
+churlish|adjective|CHUR-lish|rude and mean-spirited
+effigy|noun|EF-ih-jee|a sculpture or model of a person
+meretricious|adjective|mair-ih-TRISH-us|attractive but without real value
+perpetual|adjective|per-PECH-oo-ul|never ending
+frivolous|adjective|FRIV-uh-lus|not serious or worthwhile
+naive|adjective|ny-EEV|innocent from lack of experience
+lassitude|noun|LAS-ih-tood|physical or mental weariness
+grovel|verb|GROV-ul|to act too humbly to gain favor
+lenient|adjective|LEE-nee-ent|not strict or harsh
+diaphanous|adjective|dy-AF-uh-nus|so light and thin it is nearly see-through
+candor|noun|KAN-der|openness and honesty in speech
+solecism|noun|SOL-ih-siz-um|a mistake in grammar or manners
+decorum|noun|dih-KOR-um|proper and polite behavior
+posit|verb|POZ-it|to put forward as a basis for argument
+amorphous|adjective|uh-MOR-fus|without a clear shape or form
+suave|adjective|SWAHV|charming, confident and elegant
+amiable|adjective|AY-mee-uh-bul|having a pleasant, friendly manner
+emissary|noun|EM-ih-sair-ee|a messenger sent on a mission
+unkempt|adjective|un-KEMPT|untidy
+censure|verb|SEN-sher|to criticize formally and harshly
+misnomer|noun|mis-NOH-mer|a wrong or unsuitable name
+sublime|adjective|suh-BLYME|so beautiful it inspires awe
+exalt|verb|ig-ZAWLT|to praise highly or raise in rank
+gaudy|adjective|GAW-dee|tastelessly showy
+extricate|verb|EK-strih-kayt|to free from difficulty
+maverick|noun|MAV-er-ik|someone who thinks and acts independently
+insuperable|adjective|in-SOO-per-uh-bul|impossible to overcome
+kaleidoscopic|adjective|kuh-ly-duh-SKOP-ik|made of constantly changing patterns
+redoubtable|adjective|rih-DOW-tuh-bul|formidable, especially as an opponent
+vacillate|verb|VAS-uh-layt|to waver between choices
+supple|adjective|SUP-ul|bending easily and gracefully
+riveting|adjective|RIV-ih-ting|completely absorbing
+sardonic|adjective|sar-DON-ik|grimly mocking
+devoid|adjective|dih-VOYD|entirely lacking
 `.trim().split("\n").map(l => l.split("|"));
 
 const $ = id => document.getElementById(id);
